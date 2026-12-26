@@ -1,0 +1,57 @@
+{
+  "name": "influencer-finder",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run --project unit",
+    "test:integration": "vitest run --project integration",
+    "test:e2e": "playwright test --trace off",
+    "check": "npm run typecheck && npm run lint && npm run test && npm run build",
+    "db:start": "supabase start",
+    "db:stop": "supabase stop",
+    "db:reset": "supabase db reset",
+    "db:types": "supabase gen types typescript --local --schema public > src/types/database.ts",
+    "demo:logins": "node scripts/create-demo-logins.mjs",
+    "env:local": "node scripts/local-env.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/funnel-display": "^6.0.0",
+    "@fontsource-variable/hanken-grotesk": "^6.0.0",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.121.0",
+    "clsx": "^2.1.1",
+    "libphonenumber-js": "^1.13.19",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "next-intl": "^4.17.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "sharp": "^0.35.6",
+    "sonner": "^2.0.8",
+    "stripe": "^23.4.0",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "supabase": "^3.8.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~6.0",
+    "vitest": "^5.1.2"
+  }
+}

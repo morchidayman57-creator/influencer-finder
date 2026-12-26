@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Funnel Display Variable", "Hanken Grotesk Variable", ui-sans-serif, sans-serif;
+
+  --color-navy: #101426;
+  --color-navy-2: #191f38;
+  --color-navy-3: #2a3154;
+  --color-iris: #635bff;
+  --color-iris-dark: #4b43e0;
+  --color-violet: #8b5cf6;
+  --color-lilac: #efeeff;
+  --color-haze: #b9bbdc;
+  --color-mist: #f8fafc;
+  --color-ink: #172033;
+  --color-slate: #56627a;
+  --color-line: #e2e7f0;
+  --color-field: #8a94a8;
+  --color-good: #0a7a57;
+  --color-good-soft: #e3f6ef;
+  --color-warn: #9a4a07;
+  --color-warn-soft: #fdf1dd;
+  --color-bad: #bd1a46;
+  --color-bad-soft: #fdeaf0;
+
+  /* Radius follows size: chips are round, controls tight, surfaces softer, reel frames softest. */
+  --radius-control: 0.625rem;
+  --radius-card: 1rem;
+  --radius-frame: 1.375rem;
+
+  --shadow-soft: 0 1px 2px rgb(23 32 51 / 0.05), 0 6px 20px -8px rgb(47 43 140 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(23 32 51 / 0.06), 0 18px 40px -16px rgb(47 43 140 / 0.28);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-mist font-sans text-ink antialiased; }
+  h1, h2, h3 { @apply font-display text-balance; }
+  h1, h2 { letter-spacing: -0.022em; }
+  button, [role="button"], select, summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--color-iris); outline-offset: 2px; }
+  .on-dark :focus-visible, .on-dark:focus-visible { outline-color: #fff; }
+  dialog { margin: auto; }
+  ::selection { background: #d9d6ff; }
+}
+
+@utility shell { @apply mx-auto w-full max-w-[76rem] px-5 sm:px-8; }
+@utility brand-gradient { background-image: linear-gradient(115deg, #635bff 10%, #8b5cf6 90%); }
+
+/* Room for the floating glow behind the hero wall. */
+@utility stage {
+  background:
+    radial-gradient(60rem 34rem at 82% 8%, rgb(99 91 255 / 0.42), transparent 62%),
+    radial-gradient(40rem 26rem at 60% 100%, rgb(139 92 246 / 0.24), transparent 65%),
+    var(--color-navy);
+}
+
+@keyframes frame-in { from { opacity: 0; transform: translateY(1.5rem) scale(0.96); } }
+@utility frame-in { animation: frame-in 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; }
+}

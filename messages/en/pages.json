@@ -1,0 +1,97 @@
+{
+  "pricing": {
+    "title": "Plans for brands and creators",
+    "body": "Every account starts on Free, with no card and no trial that runs out. Paid plans are billed monthly through Stripe.",
+    "note": "Prices are in euros per account and per month. Your plan changes once Stripe confirms the payment. You can cancel from your settings at any time and keep the plan until the period ends."
+  },
+  "how": {
+    "title": "How brands and creators work together here",
+    "body": "No bidding and no middleman. A brand finds a creator, makes a written offer, and both sides keep the same record.",
+    "brands": {
+      "title": "If you are a brand",
+      "cta": "Create a brand account",
+      "steps": [
+        {
+          "title": "Set up your company",
+          "body": "Add your company name before you contact anyone. Creators see your company profile once you write to them."
+        },
+        {
+          "title": "Search and shortlist",
+          "body": "Combine filters, open profiles and save the best matches. Your search is in the page address, so you can share it with a colleague."
+        },
+        {
+          "title": "Send a message or a proposal",
+          "body": "A message opens a conversation. A proposal sets the format, budget, deliverables and deadline."
+        },
+        {
+          "title": "Agree, then mark it completed",
+          "body": "If the creator asks for changes, revise the terms and send them again. Once the work is done, complete the collaboration and leave a review."
+        }
+      ]
+    },
+    "creators": {
+      "title": "If you are a creator",
+      "cta": "Create a creator profile",
+      "steps": [
+        {
+          "title": "Build your profile",
+          "body": "Add a photo, a short introduction, your categories, languages and an indicative price."
+        },
+        {
+          "title": "Add your social accounts",
+          "body": "Enter your numbers yourself, labelled as self-reported, or connect the account where that is available to have them verified."
+        },
+        {
+          "title": "Publish when you are ready",
+          "body": "Brands can find you only after you publish. You can unpublish at any time."
+        },
+        {
+          "title": "Answer offers on your terms",
+          "body": "Accept, decline, or say what needs to change. Every version of the offer stays in its history."
+        }
+      ]
+    }
+  },
+  "about": {
+    "title": "A directory you can check, and offers in writing",
+    "body": "Influencer Finder is a marketplace where brands discover creators on TikTok, Instagram and YouTube, talk to them, and agree on collaborations. It is built for teams and creators anywhere, in English and French.",
+    "rulesTitle": "Rules we hold ourselves to",
+    "rules": [
+      {
+        "title": "No scraping",
+        "body": "We read statistics only through official APIs, and only after the creator connects the account."
+      },
+      {
+        "title": "No borrowed credibility",
+        "body": "A number the creator typed in is labelled self-reported, on the creator’s public profile."
+      },
+      {
+        "title": "Private by default",
+        "body": "Your legal name, email, phone number and date of birth never appear on a public page."
+      },
+      {
+        "title": "You can leave",
+        "body": "Download your data or delete your account from the settings, without writing to anyone."
+      }
+    ],
+    "cta": "Contact us"
+  },
+  "contact": {
+    "title": "How can we help?",
+    "body": "Tell us what you need. We answer by email, and Business accounts are answered first.",
+    "report": "To report a profile or a message, use the \"Report\" button next to it. That sends us the exact content.",
+    "name": "Name",
+    "email": "Email",
+    "topic": "Topic",
+    "message": "Message",
+    "send": "Send message",
+    "sent": "Message sent",
+    "topics": {
+      "general": "General question",
+      "account": "Account",
+      "billing": "Billing",
+      "safety": "Safety",
+      "privacy": "Privacy and data"
+    }
+  }
+}

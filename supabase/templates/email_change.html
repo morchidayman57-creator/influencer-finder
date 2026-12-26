@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+  <body style="margin:0;background:#f8fafc;padding:32px 16px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;color:#172033">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;background:#ffffff;border:1px solid #e3e8f0;border-radius:16px">
+        <tr><td style="padding:32px">
+          <p style="margin:0 0 24px;font-weight:700;color:#101426">Influencer Finder</p>
+          <h1 style="margin:0 0 12px;font-size:24px;line-height:1.25;color:#101426">{{ if eq .Data.locale "fr" }}Confirmez votre nouvel e-mail{{ else }}Confirm your new email{{ end }}</h1>
+          <p style="margin:0 0 24px;font-size:16px;line-height:1.6">{{ if eq .Data.locale "fr" }}Vous avez demandé à remplacer {{ .Email }} par {{ .NewEmail }}. Ouvrez les liens envoyés aux deux adresses.{{ else }}You asked to change your email from {{ .Email }} to {{ .NewEmail }}. Open the links sent to both addresses.{{ end }}</p>
+          <p style="margin:0 0 24px"><a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&amp;type=email_change&amp;next={{ .RedirectTo }}" style="display:inline-block;background:#635bff;color:#ffffff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:10px">{{ if eq .Data.locale "fr" }}Confirmer le changement{{ else }}Confirm change{{ end }}</a></p>
+          <p style="margin:0;font-size:14px;line-height:1.6;color:#5b6579">{{ if eq .Data.locale "fr" }}Si ce n’était pas vous, changez votre mot de passe maintenant.{{ else }}If it was not you, change your password now.{{ end }}</p>
+        </td></tr>
+      </table>
+    </td></tr></table>
+  </body>
+</html>

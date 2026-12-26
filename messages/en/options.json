@@ -1,0 +1,89 @@
+{
+  "labels": {
+    "category": "Category",
+    "platform": "Platform",
+    "country": "Country",
+    "followers": "Followers",
+    "language": "Language",
+    "currency": "Currency"
+  },
+  "categories": {
+    "gaming": "Gaming",
+    "lifestyle": "Lifestyle",
+    "fashion": "Fashion",
+    "beauty": "Beauty",
+    "fitness": "Fitness",
+    "sports": "Sports",
+    "technology": "Technology",
+    "education": "Education",
+    "travel": "Travel",
+    "food": "Food",
+    "comedy": "Comedy",
+    "business": "Business"
+  },
+  "followers": {
+    "1k-10k": "1K–10K",
+    "10k-50k": "10K–50K",
+    "50k-100k": "50K–100K",
+    "100k-500k": "100K–500K",
+    "500k-1m": "500K–1M",
+    "1m-plus": "1M+"
+  },
+  "sort": {
+    "relevant": "Most relevant",
+    "followers": "Most followers",
+    "views": "Highest average views",
+    "price": "Lowest price",
+    "recent": "Recently registered"
+  },
+  "verification": {
+    "not_verified": "Not verified",
+    "self_reported": "Self-reported",
+    "connected": "Connected account",
+    "verified": "Verified data"
+  },
+  "collaborationStatus": {
+    "pending": "Pending",
+    "accepted": "Accepted",
+    "rejected": "Rejected",
+    "negotiation": "Negotiation",
+    "cancelled": "Cancelled",
+    "completed": "Completed"
+  },
+  "formats": {
+    "video": "Video",
+    "short": "Short or reel",
+    "post": "Post",
+    "story": "Story",
+    "live": "Live",
+    "other": "Other"
+  },
+  "industries": {
+    "fashion": "Fashion",
+    "beauty": "Beauty and cosmetics",
+    "food": "Food and drink",
+    "technology": "Technology",
+    "gaming": "Gaming",
+    "travel": "Travel and hospitality",
+    "health": "Health and fitness",
+    "finance": "Finance",
+    "education": "Education",
+    "entertainment": "Entertainment",
+    "retail": "Retail",
+    "agency": "Agency",
+    "nonprofit": "Non-profit",
+    "other": "Other"
+  },
+  "campaignStatus": {
+    "draft": "Draft",
+    "active": "Active",
+    "paused": "Paused",
+    "completed": "Completed",
+    "archived": "Archived"
+  },
+  "contact": {
+    "messages_and_proposals": "Messages and proposals",
+    "proposals_only": "Proposals only",
+    "closed": "Not available right now"
+  }
+}

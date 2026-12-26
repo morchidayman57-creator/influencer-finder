@@ -1,0 +1,116 @@
+{
+  "unavailable": "Unavailable profile",
+  "due": "due {date}",
+  "list": {
+    "title": "Collaborations",
+    "brand": "Proposals you sent and how they are going.",
+    "creator": "Proposals from brands, and your answers.",
+    "filter": "Filter by status",
+    "all": "All",
+    "find": "Find creators",
+    "none": "No proposals yet",
+    "noneFiltered": "Nothing with this status",
+    "brandEmpty": "Send one from a creator’s profile, with your budget and deadline.",
+    "creatorEmpty": "A complete profile with prices gets brands to write sooner.",
+    "improve": "Improve my profile"
+  },
+  "new": {
+    "title": "New proposal",
+    "subtitle": "The creator can accept, decline or ask for changes.",
+    "pick": "Choose a creator first",
+    "pickBody": "Open a creator’s profile and choose \"Send a proposal\".",
+    "needCompany": "Creators need to know who is writing.",
+    "completeCompany": "Add your company name",
+    "priceFrom": "Indicative price from {price}",
+    "priceOnRequest": "Price on request",
+    "noPayment": "Influencer Finder does not process this payment. You and the creator arrange it directly.",
+    "send": "Send proposal"
+  },
+  "fields": {
+    "name": "Campaign name",
+    "campaign": "Part of campaign",
+    "noCampaign": "No campaign",
+    "platform": "Platform",
+    "format": "Format",
+    "description": "Description",
+    "descriptionHint": "Your product, the idea and the tone you want.",
+    "deliverables": "Deliverables",
+    "deliverablesHint": "For example: 1 video of 30–60 seconds and 2 stories.",
+    "budget": "Budget",
+    "currency": "Currency",
+    "deadline": "Deadline",
+    "additional": "Additional information"
+  },
+  "sentOn": "Sent on {date}",
+  "negotiationBrand": "The creator asked for changes. Read their note in the history, then revise the terms.",
+  "negotiationCreator": "You asked for changes. The brand can now revise the terms and send them back.",
+  "closed": "This proposal is closed.",
+  "youRated": "You rated this collaboration {rating} out of 5.",
+  "history": "History",
+  "you": "You",
+  "brand": "The brand",
+  "creator": "The creator",
+  "viewProfile": "View profile",
+  "partOf": "Part of",
+  "eventTerms": "{budget}, due {deadline}",
+  "events": {
+    "sent": "{name}: proposal sent",
+    "revised": "{name}: new terms",
+    "accepted": "{name}: accepted",
+    "rejected": "{name}: declined",
+    "negotiation": "{name}: changes requested",
+    "cancelled": "{name}: cancelled",
+    "completed": "{name}: marked as completed"
+  },
+  "actions": {
+    "note": "Note to the other side",
+    "accept": {
+      "button": "Accept",
+      "title": "Accept these terms?",
+      "body": "You agree to the deliverables, budget and deadline shown. The brand is notified.",
+      "done": "Proposal accepted"
+    },
+    "reject": {
+      "button": "Decline",
+      "title": "Decline this proposal?",
+      "body": "The proposal closes. The brand can send a new one.",
+      "done": "Proposal declined"
+    },
+    "request_changes": {
+      "button": "Request changes",
+      "title": "Request changes",
+      "body": "Say what would make this work for you, for example another date or budget.",
+      "done": "Request sent"
+    },
+    "cancel": {
+      "button": "Cancel proposal",
+      "title": "Cancel this proposal?",
+      "body": "The creator can no longer accept it. This cannot be undone.",
+      "done": "Proposal cancelled"
+    },
+    "complete": {
+      "button": "Mark as completed",
+      "title": "Is the work done?",
+      "body": "Both of you can then leave a review.",
+      "done": "Collaboration completed"
+    },
+    "revise": {
+      "button": "Revise terms",
+      "title": "Revise the terms",
+      "body": "The creator gets the new version and answers again. Earlier versions stay in the history.",
+      "submit": "Send new terms",
+      "done": "New terms sent"
+    },
+    "review": {
+      "button": "Leave a review",
+      "title": "How did it go?",
+      "brand": "Your review appears on the creator’s public profile with your company name.",
+      "creator": "Only the brand sees your review.",
+      "rating": "Rating",
+      "stars": "{count} out of 5",
+      "comment": "Comment",
+      "submit": "Post review",
+      "done": "Review posted"
+    }
+  }
+}

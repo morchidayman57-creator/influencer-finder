@@ -1,0 +1,84 @@
+{
+  "title": "Explorer les créateurs",
+  "subtitle": "Combinez les filtres pour trouver le bon profil. Les filtres d’abonnés, de vues et d’engagement portent sur un même compte.",
+  "searchLabel": "Rechercher par nom ou mot-clé",
+  "searchPlaceholder": "Nom, nom d’utilisateur ou mot-clé",
+  "sort": "Trier par",
+  "filters": "Filtres",
+  "any": {
+    "platform": "Tous les réseaux",
+    "category": "Toutes les catégories",
+    "followers": "Toutes les audiences",
+    "country": "Tous les pays",
+    "language": "Toutes les langues"
+  },
+  "minBudget": "Budget min.",
+  "maxBudget": "Budget max.",
+  "budgetNote": "Affiche les créateurs qui tarifient dans cette devise. Nous ne convertissons pas les devises.",
+  "priceSortNote": "Les prix en {currency} viennent en premier. Les autres devises suivent, car nous ne les convertissons pas.",
+  "minEngagement": "Engagement min. (%)",
+  "minViews": "Vues moyennes min.",
+  "verifiedOnly": "Uniquement les statistiques vérifiées par le réseau",
+  "planFilters": "Filtres {plan}",
+  "locked": "Inclus dans l’offre {plan}. <link>Voir les offres</link>",
+  "reset": "Réinitialiser les filtres",
+  "count": "{count, plural, one {# créateur} other {# créateurs}}",
+  "selfReportedNote": "Les chiffres d’audience sont déclarés par les créateurs, sauf ceux marqués d’une coche.",
+  "empty": {
+    "title": "Aucun créateur ne correspond à tous ces critères",
+    "body": "Retirez un filtre ou élargissez la tranche d’audience."
+  },
+  "failed": {
+    "title": "La recherche n’est pas disponible",
+    "body": "Nous n’avons pas pu joindre la base de données. Réessayez dans un instant."
+  },
+  "favorite": {
+    "add": "Ajouter aux favoris",
+    "remove": "Retirer des favoris",
+    "addName": "Ajouter {name} aux favoris",
+    "removeName": "Retirer {name} des favoris",
+    "added": "Ajouté aux favoris",
+    "removed": "Retiré des favoris"
+  },
+  "card": {
+    "demo": "Démo",
+    "from": "À partir de <b>{price}</b>",
+    "priceOnRequest": "Tarif sur demande"
+  },
+  "profile": {
+    "about": "À propos",
+    "photoOf": "Photo de {name}",
+    "demoBadge": "Profil de démonstration, personne fictive",
+    "rating": "{rating} sur 5 ({count, plural, one {# avis} other {# avis}})",
+    "notPublished": "Vous seul voyez cette page. Publiez votre profil pour que les marques vous trouvent.",
+    "hiddenByStaff": "Notre équipe a masqué ce profil. Vous seul pouvez le voir.",
+    "accounts": "Réseaux sociaux",
+    "accountsHint": "Chaque compte indique comment ses chiffres ont été obtenus.",
+    "stats": {
+      "followers": "Abonnés",
+      "views": "Vues moyennes",
+      "engagement": "Engagement"
+    },
+    "synced": "Dernière synchronisation avec le réseau le {date}",
+    "declared": "Déclaré par le créateur le {date}",
+    "portfolio": "Portfolio",
+    "viewWork": "Voir le contenu",
+    "reviews": "Avis des marques",
+    "stars": "{count} sur 5",
+    "price": "Tarif indicatif",
+    "fromPrice": "À partir de {price}",
+    "priceOnRequest": "Sur demande",
+    "priceHint": "Par collaboration. Le prix final est fixé dans la proposition.",
+    "edit": "Modifier mon profil",
+    "brandsOnly": "Seuls les comptes marque peuvent contacter les créateurs.",
+    "closed": "Ce créateur n’accepte pas de nouvelles demandes pour le moment.",
+    "propose": "Envoyer une proposition",
+    "contact": "Contacter",
+    "contactTitle": "Écrire à {name}",
+    "contactHint": "Dites qui vous êtes et ce que vous envisagez. Les créateurs peuvent signaler les spams.",
+    "message": "Message",
+    "sendMessage": "Envoyer le message",
+    "languages": "Langues",
+    "memberSince": "Profil créé le"
+  }
+}

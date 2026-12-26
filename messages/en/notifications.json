@@ -1,0 +1,27 @@
+{
+  "title": "Notifications",
+  "markAll": "Mark all as read",
+  "empty": {
+    "title": "Nothing new",
+    "body": "We will tell you here when a proposal changes or your account needs attention."
+  },
+  "someone": "Someone",
+  "types": {
+    "collaboration_received": "{name} sent you a proposal: {campaign}",
+    "collaboration_accepted": "{name} accepted your proposal: {campaign}",
+    "collaboration_rejected": "{name} declined your proposal: {campaign}",
+    "collaboration_negotiation": "{name} asked for changes: {campaign}",
+    "collaboration_cancelled": "{name} cancelled a proposal: {campaign}",
+    "collaboration_completed": "{name} marked a collaboration as completed: {campaign}",
+    "collaboration_revised": "{name} sent new terms: {campaign}",
+    "review_received": "You received a review: {rating} out of 5",
+    "profile_hidden": "Our team hid your profile: {reason}",
+    "profile_visible": "Your profile is visible again",
+    "report_closed": "We have reviewed your report. Thank you.",
+    "plan_granted": "Our team changed your plan to {plan, select, pro {Pro} business {Business} other {Free}}",
+    "plan_changed": "You are now on the {plan, select, pro {Pro} business {Business} other {Free}} plan",
+    "plan_ended": "Your paid plan has ended. You are on Free.",
+    "payment_failed": "Your last payment failed. Update your payment method.",
+    "unknown": "Your account was updated"
+  }
+}

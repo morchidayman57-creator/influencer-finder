@@ -1,0 +1,66 @@
+{
+  "title": "Offre et facturation",
+  "perMonth": "par mois",
+  "currentPlan": "Votre offre actuelle",
+  "managePlan": "Gérer mon offre",
+  "compare": "Comparer les offres",
+  "portal": "Factures et moyen de paiement",
+  "cancel": "Résilier l’offre",
+  "resume": "Garder mon offre",
+  "cancelRequested": "Demande envoyée à Stripe. Cette page se met à jour après confirmation.",
+  "processing": "Nous attendons que Stripe confirme le paiement. Rechargez cette page dans un instant.",
+  "granted": "Offerte par notre équipe, sans frais.",
+  "grantedUntil": "Offerte par notre équipe, sans frais, jusqu’au {date}.",
+  "endsOn": "Résiliée. Vous la gardez jusqu’au {date}.",
+  "renewsOn": "Renouvellement le {date}.",
+  "pastDue": "Votre dernier paiement a échoué. Mettez à jour votre moyen de paiement pour garder votre offre.",
+  "notConfigured": "Le paiement en ligne n’est pas encore activé sur ce site : les offres payantes ne peuvent pas être achetées. Rien ne sera débité.",
+  "plans": {
+    "free": {
+      "name": "Gratuit",
+      "for": "Pour être trouvé, ou faire une première recherche.",
+      "cta": "S’inscrire gratuitement",
+      "features": [
+        "Profil créateur public ou compte marque",
+        "Recherche par réseau, catégorie, pays, langue et audience",
+        "Jusqu’à {favorites} favoris",
+        "{messages, number} messages et {conversations} nouvelles conversations par jour"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "for": "Pour les marques et créateurs qui collaborent chaque mois.",
+      "cta": "Choisir Pro",
+      "features": [
+        "Tout ce que comprend l’offre gratuite",
+        "Filtres de budget et d’engagement",
+        "Favoris illimités",
+        "{messages, number} messages et {conversations} nouvelles conversations par jour",
+        "Vues quotidiennes du profil sur {days} jours, et délais de réponse aux propositions"
+      ]
+    },
+    "business": {
+      "name": "Business",
+      "for": "Pour les équipes qui mènent plusieurs collaborations à la fois.",
+      "cta": "Choisir Business",
+      "features": [
+        "Tout ce que comprend Pro",
+        "Gestion de campagnes",
+        "Jusqu’à {team} collègues sur vos campagnes",
+        "Filtres de vues moyennes et de données vérifiées",
+        "Vues du profil sur {days} jours, budget convenu et répartition par réseau",
+        "{messages, number} messages par jour et assistance prioritaire"
+      ]
+    }
+  },
+  "status": {
+    "active": "Active",
+    "trialing": "Essai",
+    "past_due": "Paiement échoué",
+    "canceled": "Terminée",
+    "unpaid": "Impayée",
+    "incomplete": "Paiement inachevé",
+    "incomplete_expired": "Paiement inachevé",
+    "paused": "En pause"
+  }
+}

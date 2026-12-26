@@ -1,0 +1,132 @@
+{
+  "hero": {
+    "title": "Find the perfect creators for your brand.",
+    "subtitle": "Discover talented creators across TikTok, Instagram and YouTube. Connect, collaborate and grow worldwide.",
+    "sentence": "Show me <category></category> creators on <platform></platform> in <country></country> with <followers></followers> followers.",
+    "anyCategory": "any kind of",
+    "anyPlatform": "any platform",
+    "anyCountry": "any country",
+    "anyFollowers": "any number of",
+    "explore": "Explore creators",
+    "join": "Join for free",
+    "wallLabel": "Choose a category"
+  },
+  "networks": {
+    "label": "Supported platforms"
+  },
+  "stats": "{creators} creators in {countries, plural, one {# country} other {# countries}}",
+  "featured": {
+    "title": "Creators to meet",
+    "all": "See all creators",
+    "note": "Audience figures are self-reported unless they carry a check mark.",
+    "demo": "Profiles marked \"Demo\" are fictional examples, not real people."
+  },
+  "how": {
+    "title": "From a brief to a signed-off collaboration",
+    "steps": [
+      {
+        "title": "Describe who you need",
+        "body": "Filter by platform, category, country, language and audience size. Each change searches the live database."
+      },
+      {
+        "title": "Compare and save",
+        "body": "Open profiles, check how each number was obtained, and keep the ones you like in your favorites."
+      },
+      {
+        "title": "Send a proposal",
+        "body": "Set the budget, deliverables and deadline. The creator accepts, declines or asks for changes."
+      },
+      {
+        "title": "Work and review",
+        "body": "Keep the conversation and every version of the terms in one place, then review each other."
+      }
+    ]
+  },
+  "benefits": {
+    "brands": {
+      "title": "For brands",
+      "items": [
+        {
+          "title": "Search that answers your brief.",
+          "body": "Filters combine on the same social account, so a match is a real match."
+        },
+        {
+          "title": "Numbers with a source.",
+          "body": "Self-reported and platform-verified statistics are never mixed up."
+        },
+        {
+          "title": "One record of the deal.",
+          "body": "Budget, deliverables and deadline stay with the proposal, including every revision."
+        }
+      ],
+      "cta": "Create a brand account"
+    },
+    "creators": {
+      "title": "For creators",
+      "items": [
+        {
+          "title": "One page for every network.",
+          "body": "Show your accounts, portfolio and prices together."
+        },
+        {
+          "title": "Clear offers.",
+          "body": "Brands state the budget and deadline before you answer."
+        },
+        {
+          "title": "You decide who writes.",
+          "body": "Accept messages, proposals only, or close contact when you are busy."
+        }
+      ],
+      "cta": "Create a creator profile"
+    }
+  },
+  "labels": {
+    "title": "You always know where a number comes from",
+    "body": "Follower counts are easy to inflate in a media kit. Every account on a creator’s page carries one of these labels.",
+    "self_reported": {
+      "name": "Self-reported",
+      "body": "The creator typed it in. We have not checked it."
+    },
+    "connected": {
+      "name": "Connected",
+      "body": "The creator proved they own the account, but the platform did not share a follower count."
+    },
+    "verified": {
+      "name": "Verified data",
+      "body": "The platform’s official API supplied the number, with the creator’s permission. The sync date is shown."
+    }
+  },
+  "pricing": {
+    "title": "Start free, upgrade when you need more",
+    "body": "Creating an account and sending proposals costs nothing. Paid plans add filters, volume and campaign tools."
+  },
+  "faq": {
+    "title": "Questions people ask",
+    "items": [
+      {
+        "q": "Do you take a commission?",
+        "a": "No. Brands and creators agree on a price and pay each other directly. Influencer Finder does not handle campaign payments."
+      },
+      {
+        "q": "Are the follower counts real?",
+        "a": "It depends on the label. \"Verified data\" comes from the platform itself. \"Self-reported\" was typed in by the creator, so ask for a screenshot before you agree on a budget."
+      },
+      {
+        "q": "Who can join?",
+        "a": "Creators and companies anywhere in the world, as long as the account holder has reached the legal age in their country."
+      },
+      {
+        "q": "Can I cancel a paid plan?",
+        "a": "Yes, from your settings. You keep the plan until the end of the period you paid for, then return to Free."
+      },
+      {
+        "q": "What happens to my data if I leave?",
+        "a": "You can download everything as a file, and delete your account yourself. Deletion removes your profile, messages and images."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Your next collaboration starts with one search.",
+    "button": "Join for free"
+  }
+}

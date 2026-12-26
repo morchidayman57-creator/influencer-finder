@@ -1,0 +1,84 @@
+{
+  "title": "Explore creators",
+  "subtitle": "Combine filters to find the right match. Follower, view and engagement filters apply to one and the same account.",
+  "searchLabel": "Search by name or keyword",
+  "searchPlaceholder": "Name, username or keyword",
+  "sort": "Sort by",
+  "filters": "Filters",
+  "any": {
+    "platform": "All platforms",
+    "category": "All categories",
+    "followers": "Any audience",
+    "country": "All countries",
+    "language": "All languages"
+  },
+  "minBudget": "Min. budget",
+  "maxBudget": "Max. budget",
+  "budgetNote": "Shows creators who price in this currency. We do not convert between currencies.",
+  "priceSortNote": "Prices in {currency} come first. Other currencies follow, because we do not convert them.",
+  "minEngagement": "Min. engagement (%)",
+  "minViews": "Min. average views",
+  "verifiedOnly": "Only statistics verified by the platform",
+  "planFilters": "{plan} filters",
+  "locked": "Part of the {plan} plan. <link>See plans</link>",
+  "reset": "Reset filters",
+  "count": "{count, plural, one {# creator} other {# creators}}",
+  "selfReportedNote": "Audience figures are self-reported unless they carry a check mark.",
+  "empty": {
+    "title": "No creator matches all of these",
+    "body": "Remove a filter or widen the audience range."
+  },
+  "failed": {
+    "title": "The search is not available",
+    "body": "We could not reach the database. Try again in a moment."
+  },
+  "favorite": {
+    "add": "Save to favorites",
+    "remove": "Remove from favorites",
+    "addName": "Save {name} to favorites",
+    "removeName": "Remove {name} from favorites",
+    "added": "Saved to favorites",
+    "removed": "Removed from favorites"
+  },
+  "card": {
+    "demo": "Demo",
+    "from": "From <b>{price}</b>",
+    "priceOnRequest": "Price on request"
+  },
+  "profile": {
+    "about": "About",
+    "photoOf": "Photo of {name}",
+    "demoBadge": "Demo profile, not a real person",
+    "rating": "{rating} out of 5 ({count, plural, one {# review} other {# reviews}})",
+    "notPublished": "Only you can see this page. Publish your profile to let brands find you.",
+    "hiddenByStaff": "Our team has hidden this profile. Only you can see it.",
+    "accounts": "Social accounts",
+    "accountsHint": "Each account shows how its numbers were obtained.",
+    "stats": {
+      "followers": "Followers",
+      "views": "Average views",
+      "engagement": "Engagement"
+    },
+    "synced": "Last synced with the platform on {date}",
+    "declared": "Declared by the creator on {date}",
+    "portfolio": "Portfolio",
+    "viewWork": "View the work",
+    "reviews": "Reviews from brands",
+    "stars": "{count} out of 5",
+    "price": "Indicative price",
+    "fromPrice": "From {price}",
+    "priceOnRequest": "On request",
+    "priceHint": "Per collaboration. The final price is agreed in the proposal.",
+    "edit": "Edit my profile",
+    "brandsOnly": "Only brand accounts can contact creators.",
+    "closed": "This creator is not taking new requests right now.",
+    "propose": "Send a proposal",
+    "contact": "Contact",
+    "contactTitle": "Write to {name}",
+    "contactHint": "Say who you are and what you have in mind. Creators can report spam.",
+    "message": "Message",
+    "sendMessage": "Send message",
+    "languages": "Languages",
+    "memberSince": "Profile created"
+  }
+}

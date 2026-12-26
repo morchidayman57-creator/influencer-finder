@@ -1,0 +1,129 @@
+{
+  "contents": "Sommaire",
+  "draftTitle": "Projet, sans valeur juridique.",
+  "draftBody": "Ce texte décrit le fonctionnement actuel du logiciel. Un juriste qualifié doit le relire et le compléter avant le lancement, y compris chaque passage entre [crochets].",
+  "privacy": {
+    "title": "Politique de confidentialité",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "Responsable du traitement",
+        "body": [
+          "Le responsable du traitement est [raison sociale, adresse, numéro d’immatriculation]. Contact pour les questions de confidentialité : [adresse e-mail]. [Désigner un délégué à la protection des données ou un représentant dans l’UE si nécessaire.]"
+        ]
+      },
+      {
+        "id": "data",
+        "title": "Données collectées",
+        "body": [
+          "Données de compte que vous fournissez : prénom, nom, e-mail, date de naissance, pays et, si vous le souhaitez, téléphone, fuseau horaire et devise. Elles ne sont jamais affichées publiquement.",
+          "Données de profil créateur que vous publiez : nom affiché, nom d’utilisateur, photo, présentation, catégories, langues, tarifs, portfolio, réseaux sociaux et leurs statistiques.",
+          "Données d’entreprise, visibles seulement par les créateurs que la marque a contactés et par son équipe.",
+          "Messages, propositions, avis, signalements et demandes d’assistance.",
+          "Vues de profil, comptées avec un code dérivé de l’adresse IP et du navigateur du visiteur. Ce code change chaque jour et ne nous permet pas en pratique de retrouver l’adresse."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "Finalités et bases légales",
+        "body": [
+          "Pour fournir le service auquel vous vous êtes inscrit (contrat), prévenir les abus et sécuriser les comptes (intérêt légitime), et respecter des obligations légales comme la comptabilité. [Confirmer chaque base légale.]",
+          "Votre date de naissance sert uniquement à vérifier que vous êtes majeur."
+        ]
+      },
+      {
+        "id": "social",
+        "title": "Comptes sociaux connectés",
+        "body": [
+          "Si vous connectez TikTok, Instagram ou YouTube, nous recevons le nom, l’identifiant et les statistiques du compte via leurs API officielles. Les jetons d’accès sont chiffrés, jamais affichés, et supprimés lorsque vous retirez le compte.",
+          "[Pour YouTube, ajouter les références requises aux conditions de YouTube, aux règles de confidentialité de Google et à la révocation de l’accès.]"
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "Destinataires",
+        "body": [
+          "Nos sous-traitants : Supabase (base de données, connexion, stockage), Vercel (hébergement) et Stripe (paiements). [Ajouter le fournisseur d’e-mail, les lieux, les garanties de transfert et les contrats.] Nous ne vendons pas de données personnelles.",
+          "Nos modérateurs voient les contenus signalés et les informations de compte. Ils ne peuvent pas ouvrir les conversations privées."
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "Durée de conservation",
+        "body": [
+          "Tant que votre compte existe. Lorsque vous le supprimez, votre profil, vos messages, propositions et images sont supprimés aussi. Les signalements et journaux d’administration sont conservés sans votre nom. [Fixer les durées pour les journaux, sauvegardes et factures.]"
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Vos droits",
+        "body": [
+          "Dans les paramètres, vous pouvez corriger vos informations, télécharger vos données et supprimer votre compte. Vous pouvez aussi demander une limitation ou vous opposer à un usage, et saisir votre autorité de protection des données."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies",
+        "body": [
+          "Nous utilisons uniquement les cookies nécessaires au site : votre session, votre langue et un cookie de sécurité de dix minutes lorsque vous connectez un réseau social. Nous n’utilisons aucun cookie publicitaire ou de mesure d’audience, d’où l’absence de bandeau. Si cela change, votre consentement sera demandé avant."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Conditions d’utilisation",
+    "sections": [
+      {
+        "id": "service",
+        "title": "Le service",
+        "body": [
+          "Influencer Finder, exploité par [raison sociale], aide les marques à trouver des créateurs, à échanger et à formaliser des propositions. Nous ne sommes pas partie aux accords entre marques et créateurs."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "Conditions d’accès",
+        "body": [
+          "Vous devez être majeur dans votre pays et capable de contracter. Le logiciel exige au moins 18 ans, davantage dans certains pays. [Confirmer l’âge pour chaque marché.]",
+          "Si vous agissez pour une entreprise, vous confirmez y être autorisé."
+        ]
+      },
+      {
+        "id": "conduct",
+        "title": "Usages interdits",
+        "body": [
+          "Le spam, les arnaques, le harcèlement, l’usurpation d’identité, les fausses statistiques, les contenus illégaux et la collecte automatisée de données du site.",
+          "Nous pouvons masquer des contenus ou suspendre des comptes enfreignant ces règles. Vous pouvez contester une décision via la page de contact. [Ajouter la procédure de réclamation prévue par le règlement européen sur les services numériques, le cas échéant.]"
+        ]
+      },
+      {
+        "id": "statistics",
+        "title": "Statistiques",
+        "body": [
+          "Les statistiques déclarées proviennent des créateurs et ne sont pas contrôlées par nous. Les statistiques vérifiées sont lues auprès du réseau à la date affichée et peuvent avoir changé depuis."
+        ]
+      },
+      {
+        "id": "collaborations",
+        "title": "Collaborations",
+        "body": [
+          "L’acceptation d’une proposition atteste que les deux parties en ont accepté les conditions. Le paiement, la facturation, les taxes, les droits d’usage et la mention publicitaire relèvent de la marque et du créateur."
+        ]
+      },
+      {
+        "id": "plans",
+        "title": "Offres payantes",
+        "body": [
+          "Les offres payantes se renouvellent chaque mois jusqu’à résiliation. La résiliation prend effet à la fin de la période payée. [Ajouter les taxes, remboursements, le droit de rétractation des consommateurs et les changements de prix.]"
+        ]
+      },
+      {
+        "id": "liability",
+        "title": "Responsabilité et droit applicable",
+        "body": [
+          "[Limitation de responsabilité, droit applicable, tribunaux compétents et règlement des litiges, à rédiger par un juriste.]"
+        ]
+      }
+    ]
+  }
+}

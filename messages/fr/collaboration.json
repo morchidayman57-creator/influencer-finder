@@ -1,0 +1,116 @@
+{
+  "unavailable": "Profil indisponible",
+  "due": "échéance le {date}",
+  "list": {
+    "title": "Collaborations",
+    "brand": "Vos propositions envoyées et leur avancement.",
+    "creator": "Les propositions des marques, et vos réponses.",
+    "filter": "Filtrer par statut",
+    "all": "Toutes",
+    "find": "Trouver des créateurs",
+    "none": "Aucune proposition pour le moment",
+    "noneFiltered": "Rien avec ce statut",
+    "brandEmpty": "Envoyez-en une depuis le profil d’un créateur, avec votre budget et votre échéance.",
+    "creatorEmpty": "Un profil complet avec des tarifs incite les marques à vous écrire.",
+    "improve": "Améliorer mon profil"
+  },
+  "new": {
+    "title": "Nouvelle proposition",
+    "subtitle": "Le créateur peut accepter, refuser ou demander des modifications.",
+    "pick": "Choisissez d’abord un créateur",
+    "pickBody": "Ouvrez le profil d’un créateur et choisissez « Envoyer une proposition ».",
+    "needCompany": "Les créateurs doivent savoir qui leur écrit.",
+    "completeCompany": "Ajouter le nom de votre entreprise",
+    "priceFrom": "Tarif indicatif à partir de {price}",
+    "priceOnRequest": "Tarif sur demande",
+    "noPayment": "Influencer Finder ne traite pas ce paiement. Vous le réglez directement avec le créateur.",
+    "send": "Envoyer la proposition"
+  },
+  "fields": {
+    "name": "Nom de la campagne",
+    "campaign": "Rattacher à une campagne",
+    "noCampaign": "Aucune campagne",
+    "platform": "Réseau",
+    "format": "Format",
+    "description": "Description",
+    "descriptionHint": "Votre produit, l’idée et le ton souhaité.",
+    "deliverables": "Livrables",
+    "deliverablesHint": "Par exemple : 1 vidéo de 30 à 60 secondes et 2 stories.",
+    "budget": "Budget",
+    "currency": "Devise",
+    "deadline": "Échéance",
+    "additional": "Informations complémentaires"
+  },
+  "sentOn": "Envoyée le {date}",
+  "negotiationBrand": "Le créateur demande des modifications. Lisez sa note dans l’historique, puis révisez les conditions.",
+  "negotiationCreator": "Vous avez demandé des modifications. La marque peut maintenant réviser les conditions et vous les renvoyer.",
+  "closed": "Cette proposition est close.",
+  "youRated": "Vous avez noté cette collaboration {rating} sur 5.",
+  "history": "Historique",
+  "you": "Vous",
+  "brand": "La marque",
+  "creator": "Le créateur",
+  "viewProfile": "Voir le profil",
+  "partOf": "Fait partie de",
+  "eventTerms": "{budget}, échéance le {deadline}",
+  "events": {
+    "sent": "{name} : proposition envoyée",
+    "revised": "{name} : nouvelles conditions",
+    "accepted": "{name} : acceptée",
+    "rejected": "{name} : refusée",
+    "negotiation": "{name} : modifications demandées",
+    "cancelled": "{name} : annulée",
+    "completed": "{name} : marquée comme terminée"
+  },
+  "actions": {
+    "note": "Note à l’autre partie",
+    "accept": {
+      "button": "Accepter",
+      "title": "Accepter ces conditions ?",
+      "body": "Vous acceptez les livrables, le budget et l’échéance indiqués. La marque est informée.",
+      "done": "Proposition acceptée"
+    },
+    "reject": {
+      "button": "Refuser",
+      "title": "Refuser cette proposition ?",
+      "body": "La proposition est close. La marque pourra en envoyer une nouvelle.",
+      "done": "Proposition refusée"
+    },
+    "request_changes": {
+      "button": "Demander des modifications",
+      "title": "Demander des modifications",
+      "body": "Dites ce qui vous conviendrait, par exemple une autre date ou un autre budget.",
+      "done": "Demande envoyée"
+    },
+    "cancel": {
+      "button": "Annuler la proposition",
+      "title": "Annuler cette proposition ?",
+      "body": "Le créateur ne pourra plus l’accepter. Cette action est irréversible.",
+      "done": "Proposition annulée"
+    },
+    "complete": {
+      "button": "Marquer comme terminée",
+      "title": "Le travail est-il terminé ?",
+      "body": "Vous pourrez ensuite tous deux laisser un avis.",
+      "done": "Collaboration terminée"
+    },
+    "revise": {
+      "button": "Réviser les conditions",
+      "title": "Réviser les conditions",
+      "body": "Le créateur reçoit la nouvelle version et répond de nouveau. Les versions précédentes restent dans l’historique.",
+      "submit": "Envoyer les nouvelles conditions",
+      "done": "Nouvelles conditions envoyées"
+    },
+    "review": {
+      "button": "Laisser un avis",
+      "title": "Comment cela s’est-il passé ?",
+      "brand": "Votre avis apparaît sur le profil public du créateur avec le nom de votre entreprise.",
+      "creator": "Seule la marque voit votre avis.",
+      "rating": "Note",
+      "stars": "{count} sur 5",
+      "comment": "Commentaire",
+      "submit": "Publier l’avis",
+      "done": "Avis publié"
+    }
+  }
+}

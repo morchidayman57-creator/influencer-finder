@@ -1,0 +1,66 @@
+{
+  "title": "Plan and billing",
+  "perMonth": "per month",
+  "currentPlan": "Your current plan",
+  "managePlan": "Manage my plan",
+  "compare": "Compare plans",
+  "portal": "Invoices and payment method",
+  "cancel": "Cancel plan",
+  "resume": "Keep my plan",
+  "cancelRequested": "Request sent to Stripe. This page updates once it is confirmed.",
+  "processing": "We are waiting for Stripe to confirm the payment. Reload this page in a moment.",
+  "granted": "Granted by our team at no charge.",
+  "grantedUntil": "Granted by our team at no charge until {date}.",
+  "endsOn": "Cancelled. You keep it until {date}.",
+  "renewsOn": "Renews on {date}.",
+  "pastDue": "Your last payment failed. Update your payment method to keep your plan.",
+  "notConfigured": "Online payment is not switched on for this site yet, so paid plans cannot be bought. Nothing will be charged.",
+  "plans": {
+    "free": {
+      "name": "Free",
+      "for": "To be found, or to try out a first search.",
+      "cta": "Join for free",
+      "features": [
+        "Public creator profile or brand account",
+        "Search by platform, category, country, language and audience",
+        "Up to {favorites} favorites",
+        "{messages, number} messages and {conversations} new conversations a day"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "for": "For brands and creators who work together every month.",
+      "cta": "Choose Pro",
+      "features": [
+        "Everything in Free",
+        "Budget and engagement filters",
+        "Unlimited favorites",
+        "{messages, number} messages and {conversations} new conversations a day",
+        "{days} days of daily profile views, and proposal response times"
+      ]
+    },
+    "business": {
+      "name": "Business",
+      "for": "For teams that run several collaborations at once.",
+      "cta": "Choose Business",
+      "features": [
+        "Everything in Pro",
+        "Campaign management",
+        "Up to {team} teammates on your campaigns",
+        "Average views and verified-data filters",
+        "{days} days of profile views, agreed budget and platform breakdown",
+        "{messages, number} messages a day and priority support"
+      ]
+    }
+  },
+  "status": {
+    "active": "Active",
+    "trialing": "Trial",
+    "past_due": "Payment failed",
+    "canceled": "Ended",
+    "unpaid": "Unpaid",
+    "incomplete": "Payment not finished",
+    "incomplete_expired": "Payment not finished",
+    "paused": "Paused"
+  }
+}

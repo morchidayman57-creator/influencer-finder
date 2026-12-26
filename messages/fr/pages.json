@@ -1,0 +1,97 @@
+{
+  "pricing": {
+    "title": "Des offres pour marques et créateurs",
+    "body": "Chaque compte démarre sur l’offre gratuite, sans carte bancaire ni période d’essai. Les offres payantes sont facturées chaque mois via Stripe.",
+    "note": "Les prix sont en euros, par compte et par mois. Votre offre change dès que Stripe confirme le paiement. Vous pouvez résilier à tout moment dans vos paramètres et gardez l’offre jusqu’à la fin de la période."
+  },
+  "how": {
+    "title": "Comment marques et créateurs travaillent ensemble ici",
+    "body": "Ni enchères, ni intermédiaire. Une marque trouve un créateur, fait une offre écrite, et les deux parties gardent la même trace.",
+    "brands": {
+      "title": "Vous êtes une marque",
+      "cta": "Créer un compte marque",
+      "steps": [
+        {
+          "title": "Présentez votre entreprise",
+          "body": "Ajoutez le nom de votre entreprise avant tout contact. Les créateurs voient votre fiche dès que vous leur écrivez."
+        },
+        {
+          "title": "Cherchez et sélectionnez",
+          "body": "Combinez les filtres, ouvrez les profils et enregistrez les meilleurs. Votre recherche est dans l’adresse de la page : partagez-la avec un collègue."
+        },
+        {
+          "title": "Envoyez un message ou une proposition",
+          "body": "Un message ouvre une conversation. Une proposition fixe le format, le budget, les livrables et l’échéance."
+        },
+        {
+          "title": "Concluez, puis marquez comme terminé",
+          "body": "Si le créateur demande des modifications, révisez les conditions et renvoyez-les. Une fois le travail livré, clôturez la collaboration et laissez un avis."
+        }
+      ]
+    },
+    "creators": {
+      "title": "Vous êtes créateur",
+      "cta": "Créer un profil créateur",
+      "steps": [
+        {
+          "title": "Créez votre profil",
+          "body": "Ajoutez une photo, une courte présentation, vos catégories, vos langues et un tarif indicatif."
+        },
+        {
+          "title": "Ajoutez vos réseaux sociaux",
+          "body": "Saisissez vos chiffres, signalés comme déclarés, ou connectez le compte lorsque c’est possible pour les faire vérifier."
+        },
+        {
+          "title": "Publiez quand vous êtes prêt",
+          "body": "Les marques ne vous trouvent qu’après publication. Vous pouvez retirer votre profil à tout moment."
+        },
+        {
+          "title": "Répondez aux offres à vos conditions",
+          "body": "Acceptez, refusez ou dites ce qui doit changer. Chaque version de l’offre reste dans l’historique."
+        }
+      ]
+    }
+  },
+  "about": {
+    "title": "Un annuaire vérifiable, et des offres écrites",
+    "body": "Influencer Finder est une place de marché où les marques découvrent des créateurs sur TikTok, Instagram et YouTube, échangent avec eux et concluent des collaborations. Elle s’adresse aux équipes et créateurs du monde entier, en anglais et en français.",
+    "rulesTitle": "Les règles que nous nous imposons",
+    "rules": [
+      {
+        "title": "Pas de scraping",
+        "body": "Nous lisons les statistiques uniquement via les API officielles, et seulement après connexion par le créateur."
+      },
+      {
+        "title": "Pas de crédibilité empruntée",
+        "body": "Un chiffre saisi par le créateur est signalé comme déclaré sur son profil public."
+      },
+      {
+        "title": "Privé par défaut",
+        "body": "Votre nom légal, e-mail, téléphone et date de naissance n’apparaissent jamais sur une page publique."
+      },
+      {
+        "title": "Vous pouvez partir",
+        "body": "Téléchargez vos données ou supprimez votre compte depuis les paramètres, sans écrire à personne."
+      }
+    ],
+    "cta": "Nous contacter"
+  },
+  "contact": {
+    "title": "Comment pouvons-nous vous aider ?",
+    "body": "Dites-nous ce dont vous avez besoin. Nous répondons par e-mail, en priorité aux comptes Business.",
+    "report": "Pour signaler un profil ou un message, utilisez le bouton « Signaler » à côté. Nous recevrons ainsi le contenu exact.",
+    "name": "Nom",
+    "email": "E-mail",
+    "topic": "Sujet",
+    "message": "Message",
+    "send": "Envoyer le message",
+    "sent": "Message envoyé",
+    "topics": {
+      "general": "Question générale",
+      "account": "Compte",
+      "billing": "Facturation",
+      "safety": "Sécurité",
+      "privacy": "Confidentialité et données"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "labels": {
+    "category": "Catégorie",
+    "platform": "Réseau",
+    "country": "Pays",
+    "followers": "Abonnés",
+    "language": "Langue",
+    "currency": "Devise"
+  },
+  "categories": {
+    "gaming": "Jeux vidéo",
+    "lifestyle": "Lifestyle",
+    "fashion": "Mode",
+    "beauty": "Beauté",
+    "fitness": "Fitness",
+    "sports": "Sport",
+    "technology": "Tech",
+    "education": "Éducation",
+    "travel": "Voyage",
+    "food": "Cuisine",
+    "comedy": "Humour",
+    "business": "Business"
+  },
+  "followers": {
+    "1k-10k": "1 k–10 k",
+    "10k-50k": "10 k–50 k",
+    "50k-100k": "50 k–100 k",
+    "100k-500k": "100 k–500 k",
+    "500k-1m": "500 k–1 M",
+    "1m-plus": "Plus de 1 M"
+  },
+  "sort": {
+    "relevant": "Plus pertinents",
+    "followers": "Plus d’abonnés",
+    "views": "Meilleures vues moyennes",
+    "price": "Prix le plus bas",
+    "recent": "Inscrits récemment"
+  },
+  "verification": {
+    "not_verified": "Non vérifié",
+    "self_reported": "Déclaré par le créateur",
+    "connected": "Compte connecté",
+    "verified": "Données vérifiées"
+  },
+  "collaborationStatus": {
+    "pending": "En attente",
+    "accepted": "Acceptée",
+    "rejected": "Refusée",
+    "negotiation": "Négociation",
+    "cancelled": "Annulée",
+    "completed": "Terminée"
+  },
+  "formats": {
+    "video": "Vidéo",
+    "short": "Short ou reel",
+    "post": "Publication",
+    "story": "Story",
+    "live": "Live",
+    "other": "Autre"
+  },
+  "industries": {
+    "fashion": "Mode",
+    "beauty": "Beauté et cosmétiques",
+    "food": "Alimentation et boissons",
+    "technology": "Technologie",
+    "gaming": "Jeux vidéo",
+    "travel": "Voyage et hôtellerie",
+    "health": "Santé et sport",
+    "finance": "Finance",
+    "education": "Éducation",
+    "entertainment": "Divertissement",
+    "retail": "Commerce",
+    "agency": "Agence",
+    "nonprofit": "Association",
+    "other": "Autre"
+  },
+  "campaignStatus": {
+    "draft": "Brouillon",
+    "active": "Active",
+    "paused": "En pause",
+    "completed": "Terminée",
+    "archived": "Archivée"
+  },
+  "contact": {
+    "messages_and_proposals": "Messages et propositions",
+    "proposals_only": "Propositions uniquement",
+    "closed": "Pas disponible pour le moment"
+  }
+}

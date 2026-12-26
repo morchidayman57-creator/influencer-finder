@@ -1,0 +1,75 @@
+{
+  "slogan": "Find the perfect creators. Build powerful partnerships.",
+  "skip": "Skip to content",
+  "optional": "optional",
+  "cancel": "Cancel",
+  "close": "Close",
+  "pagination": "Pagination",
+  "previous": "Previous",
+  "next": "Next",
+  "pageOf": "Page {page} of {pages}",
+  "imageHint": "JPEG, PNG or WebP, up to 4 MB.",
+  "nav": {
+    "main": "Main menu",
+    "home": "Home",
+    "explore": "Explore creators",
+    "how": "How it works",
+    "pricing": "Pricing",
+    "dashboard": "Dashboard",
+    "login": "Log in",
+    "signup": "Sign up",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language"
+  },
+  "footer": {
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "cookies": "Cookies",
+    "terms": "Terms",
+    "trademarks": "Not affiliated with TikTok, Instagram or YouTube."
+  },
+  "notFound": {
+    "title": "This page does not exist",
+    "body": "The link may be old, or the creator may have unpublished their profile.",
+    "explore": "Explore creators",
+    "home": "Go to the home page"
+  },
+  "crash": {
+    "title": "This page could not be loaded",
+    "body": "Nothing you entered has been changed on our side. Try again, and contact us if it keeps happening.",
+    "reference": "Reference: {id}",
+    "retry": "Try again"
+  },
+  "chart": {
+    "table": "Show as a table",
+    "date": "Date"
+  },
+  "report": {
+    "trigger": "Report",
+    "title": {
+      "creator_profile": "Report this profile",
+      "brand_profile": "Report this company",
+      "message": "Report this message",
+      "review": "Report this review"
+    },
+    "body": "Our team receives a copy of the reported content. The other person is not told who reported them.",
+    "reason": "Reason",
+    "choose": "Choose a reason",
+    "details": "What happened?",
+    "send": "Send report",
+    "sent": "Report sent",
+    "reasons": {
+      "spam": "Spam",
+      "scam": "Scam",
+      "harassment": "Harassment",
+      "fraud": "Fake profile or numbers",
+      "inappropriate": "Inappropriate content",
+      "other": "Something else"
+    }
+  }
+}

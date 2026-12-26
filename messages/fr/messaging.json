@@ -1,0 +1,28 @@
+{
+  "title": "Messages",
+  "conversations": "Conversations",
+  "choose": "Choisissez une conversation",
+  "with": "Conversation avec {name}",
+  "history": "Historique des messages",
+  "back": "Retour aux conversations",
+  "you": "Vous :",
+  "unread": "non lus",
+  "older": "Charger les messages précédents",
+  "read": "Lu",
+  "write": "Écrire un message",
+  "send": "Envoyer",
+  "block": "Bloquer",
+  "unblock": "Débloquer",
+  "blockTitle": "Bloquer {name} ?",
+  "blockBody": "Aucun de vous ne pourra écrire dans cette conversation. Vous pourrez revenir en arrière.",
+  "unblockTitle": "Débloquer {name} ?",
+  "unblockBody": "Vous pourrez de nouveau écrire tous les deux.",
+  "blockedByMe": "Vous avez bloqué cette conversation. Débloquez-la pour écrire.",
+  "blocked": "Cette conversation est fermée.",
+  "empty": {
+    "title": "Aucune conversation pour le moment",
+    "find": "Trouver des créateurs",
+    "brand": "Ouvrez le profil d’un créateur et choisissez « Contacter » pour commencer.",
+    "creator": "Lorsqu’une marque vous écrit, la conversation apparaît ici."
+  }
+}

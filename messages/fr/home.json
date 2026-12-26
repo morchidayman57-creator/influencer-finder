@@ -1,0 +1,132 @@
+{
+  "hero": {
+    "title": "Trouvez les créateurs idéaux pour votre marque.",
+    "subtitle": "Découvrez des créateurs de talent sur TikTok, Instagram et YouTube. Échangez, collaborez et développez-vous partout dans le monde.",
+    "sentence": "Je cherche un créateur <category></category> sur <platform></platform>, pays : <country></country>, abonnés : <followers></followers>.",
+    "anyCategory": "de tout type",
+    "anyPlatform": "tous les réseaux",
+    "anyCountry": "tous",
+    "anyFollowers": "toute audience",
+    "explore": "Explorer les créateurs",
+    "join": "S’inscrire gratuitement",
+    "wallLabel": "Choisir une catégorie"
+  },
+  "networks": {
+    "label": "Réseaux pris en charge"
+  },
+  "stats": "{creators} créateurs dans {countries, plural, one {# pays} other {# pays}}",
+  "featured": {
+    "title": "Des créateurs à découvrir",
+    "all": "Voir tous les créateurs",
+    "note": "Les chiffres d’audience sont déclarés par les créateurs, sauf ceux marqués d’une coche.",
+    "demo": "Les profils marqués « Démo » sont des exemples fictifs, pas de vraies personnes."
+  },
+  "how": {
+    "title": "Du brief à la collaboration conclue",
+    "steps": [
+      {
+        "title": "Décrivez qui vous cherchez",
+        "body": "Filtrez par réseau, catégorie, pays, langue et audience. Chaque changement interroge la base en direct."
+      },
+      {
+        "title": "Comparez et enregistrez",
+        "body": "Ouvrez les profils, vérifiez l’origine de chaque chiffre et gardez ceux qui vous plaisent en favoris."
+      },
+      {
+        "title": "Envoyez une proposition",
+        "body": "Fixez le budget, les livrables et l’échéance. Le créateur accepte, refuse ou demande des modifications."
+      },
+      {
+        "title": "Travaillez et évaluez",
+        "body": "Gardez la conversation et chaque version des conditions au même endroit, puis évaluez-vous."
+      }
+    ]
+  },
+  "benefits": {
+    "brands": {
+      "title": "Pour les marques",
+      "items": [
+        {
+          "title": "Une recherche qui répond à votre brief.",
+          "body": "Les filtres s’appliquent au même compte social : un résultat correspond vraiment."
+        },
+        {
+          "title": "Des chiffres avec leur origine.",
+          "body": "Les statistiques déclarées et celles vérifiées par le réseau ne sont jamais confondues."
+        },
+        {
+          "title": "Une trace unique de l’accord.",
+          "body": "Budget, livrables et échéance restent attachés à la proposition, révisions comprises."
+        }
+      ],
+      "cta": "Créer un compte marque"
+    },
+    "creators": {
+      "title": "Pour les créateurs",
+      "items": [
+        {
+          "title": "Une page pour tous vos réseaux.",
+          "body": "Présentez vos comptes, votre portfolio et vos tarifs ensemble."
+        },
+        {
+          "title": "Des offres claires.",
+          "body": "Les marques annoncent le budget et l’échéance avant votre réponse."
+        },
+        {
+          "title": "Vous décidez qui vous écrit.",
+          "body": "Acceptez les messages, les propositions seules, ou fermez les contacts quand vous êtes occupé."
+        }
+      ],
+      "cta": "Créer un profil créateur"
+    }
+  },
+  "labels": {
+    "title": "Vous savez toujours d’où vient un chiffre",
+    "body": "Un nombre d’abonnés est facile à gonfler dans un dossier. Chaque compte affiché sur la page d’un créateur porte l’un de ces labels.",
+    "self_reported": {
+      "name": "Déclaré",
+      "body": "Saisi par le créateur. Nous ne l’avons pas contrôlé."
+    },
+    "connected": {
+      "name": "Connecté",
+      "body": "Le créateur a prouvé que le compte lui appartient, mais le réseau n’a pas partagé le nombre d’abonnés."
+    },
+    "verified": {
+      "name": "Données vérifiées",
+      "body": "Le chiffre provient de l’API officielle du réseau, avec l’accord du créateur. La date de synchronisation est affichée."
+    }
+  },
+  "pricing": {
+    "title": "Commencez gratuitement, évoluez au besoin",
+    "body": "Créer un compte et envoyer des propositions ne coûte rien. Les offres payantes ajoutent des filtres, du volume et des outils de campagne."
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "q": "Prenez-vous une commission ?",
+        "a": "Non. Marques et créateurs conviennent d’un prix et se règlent directement. Influencer Finder ne gère pas les paiements des campagnes."
+      },
+      {
+        "q": "Les nombres d’abonnés sont-ils réels ?",
+        "a": "Cela dépend du label. « Données vérifiées » vient du réseau lui-même. « Déclaré » a été saisi par le créateur : demandez une capture d’écran avant de fixer un budget."
+      },
+      {
+        "q": "Qui peut s’inscrire ?",
+        "a": "Les créateurs et entreprises du monde entier, à condition que le titulaire du compte soit majeur dans son pays."
+      },
+      {
+        "q": "Puis-je résilier une offre payante ?",
+        "a": "Oui, depuis vos paramètres. Vous gardez l’offre jusqu’à la fin de la période payée, puis revenez à l’offre gratuite."
+      },
+      {
+        "q": "Que deviennent mes données si je pars ?",
+        "a": "Vous pouvez tout télécharger dans un fichier et supprimer vous-même votre compte. La suppression efface votre profil, vos messages et vos images."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Votre prochaine collaboration commence par une recherche.",
+    "button": "S’inscrire gratuitement"
+  }
+}

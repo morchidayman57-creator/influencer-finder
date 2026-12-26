@@ -1,0 +1,62 @@
+{
+  "title": "Settings",
+  "subtitle": "Your private details, plan and data.",
+  "save": "Save changes",
+  "saved": "Changes saved",
+  "currentPassword": "Current password",
+  "details": {
+    "title": "Personal details",
+    "private": "Never shown on your public page.",
+    "phone": "Phone",
+    "phoneHint": "Numbers without a country code are read as local.",
+    "timezone": "Time zone",
+    "currency": "Preferred currency"
+  },
+  "email": {
+    "title": "Email address",
+    "current": "You log in with <b>{email}</b>.",
+    "new": "New email",
+    "submit": "Change email",
+    "sent": "Open the links sent to both addresses to confirm"
+  },
+  "password": {
+    "title": "Password",
+    "submit": "Change password",
+    "done": "Password changed. Other devices were logged out."
+  },
+  "data": {
+    "title": "Your data",
+    "exportBody": "Download your account, profile, messages, proposals and settings as a JSON file.",
+    "export": "Download my data",
+    "deleteBody": "Deleting your account removes your profile, conversations, proposals and images for good, and cancels a paid plan.",
+    "delete": "Delete my account",
+    "deleteTitle": "Delete your account?",
+    "deleteWarning": "This cannot be undone. Conversations also disappear for the people you talked to.",
+    "deleteConfirm": "Delete my account"
+  },
+  "nav": {
+    "label": "Dashboard",
+    "overview": "Overview",
+    "profile": "Public profile",
+    "company": "Company profile",
+    "social": "Social accounts",
+    "collaborations": "Collaborations",
+    "messages": "Messages",
+    "settings": "Settings",
+    "favorites": "Favorites",
+    "campaigns": "Campaigns",
+    "notifications": "Notifications",
+    "notificationsCount": "{count, plural, =0 {Notifications} one {Notifications, # new} other {Notifications, # new}}",
+    "explore": "Explore creators",
+    "admin": "Administration",
+    "logout": "Log out",
+    "unread": "unread"
+  },
+  "overview": {
+    "seeAll": "See all",
+    "activity": "Recent activity",
+    "noActivity": "Answers to proposals and other news appear here.",
+    "messages": "Recent messages",
+    "noMessages": "No conversations yet."
+  }
+}

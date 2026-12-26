@@ -1,0 +1,129 @@
+{
+  "contents": "Contents",
+  "draftTitle": "Draft, not in force.",
+  "draftBody": "This text describes how the software works today. A qualified lawyer must review and complete it before launch, including every part in [brackets].",
+  "privacy": {
+    "title": "Privacy policy",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "Who is responsible",
+        "body": [
+          "The data controller is [company name, address, registration number]. Contact for privacy questions: [email address]. [Name a data protection officer or EU representative if required.]"
+        ]
+      },
+      {
+        "id": "data",
+        "title": "What we collect",
+        "body": [
+          "Account data you give us: first and last name, email, date of birth, country, and optionally phone number, time zone and currency. This is never shown publicly.",
+          "Creator profile data you publish: display name, username, picture, introduction, categories, languages, prices, portfolio, social accounts and their statistics.",
+          "Company data, shown only to creators the brand has contacted and to its team.",
+          "Messages, proposals, reviews, reports and support requests.",
+          "Profile views, counted with a code derived from the visitor’s IP address and browser. The code changes every day and cannot be turned back into an address by us in practice."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "Why we use it",
+        "body": [
+          "To provide the service you signed up for (contract), to prevent abuse and keep accounts secure (legitimate interest), and to meet legal duties such as accounting. [Confirm each legal basis.]",
+          "Your date of birth is used only to check that you have reached legal age."
+        ]
+      },
+      {
+        "id": "social",
+        "title": "Connected social accounts",
+        "body": [
+          "If you connect TikTok, Instagram or YouTube, we receive your account name, identifier and statistics through their official APIs. Access tokens are encrypted, never shown, and deleted when you remove the account.",
+          "[For YouTube, add the required references to the YouTube Terms of Service, the Google Privacy Policy and how to revoke access.]"
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "Who receives it",
+        "body": [
+          "Our processors: Supabase (database, login, file storage), Vercel (hosting) and Stripe (payments). [Add the email provider, locations, transfer safeguards and agreements.] We do not sell personal data.",
+          "Our moderators see reported content and account details. They cannot open private conversations."
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "How long we keep it",
+        "body": [
+          "While your account exists. When you delete it, your profile, messages, proposals and images are deleted with it. Reports and administrative logs are kept without your name attached. [Set retention periods for logs, backups and invoices.]"
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Your rights",
+        "body": [
+          "In Settings you can correct your details, download your data and delete your account. You can also ask us to restrict or object to a use, and complain to your data protection authority."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies",
+        "body": [
+          "We set only cookies the site needs: your login session, your language, and a ten-minute security cookie while you connect a social account. We use no advertising or analytics cookies, which is why there is no consent banner. If that changes, consent will be asked first."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of service",
+    "sections": [
+      {
+        "id": "service",
+        "title": "The service",
+        "body": [
+          "Influencer Finder, operated by [company name], helps brands find creators, exchange messages and record proposals. We are not a party to the agreements between brands and creators."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "Who may use it",
+        "body": [
+          "You must be of legal age in your country and able to enter into contracts. The software requires at least 18 years, and more in some countries. [Confirm the age for each market.]",
+          "If you act for a company, you confirm that you are allowed to do so."
+        ]
+      },
+      {
+        "id": "conduct",
+        "title": "What is not allowed",
+        "body": [
+          "Spam, scams, harassment, impersonation, false statistics, illegal content, and collecting data from the site automatically.",
+          "We may hide content or suspend accounts that break these rules. You can contest a decision through the contact page. [Add the complaint procedure required by the EU Digital Services Act, if it applies.]"
+        ]
+      },
+      {
+        "id": "statistics",
+        "title": "Statistics",
+        "body": [
+          "Self-reported statistics come from creators and are not checked by us. Verified statistics are read from the platform on the date shown and may have changed since."
+        ]
+      },
+      {
+        "id": "collaborations",
+        "title": "Collaborations",
+        "body": [
+          "Accepting a proposal records that both sides agreed to its terms. Payment, invoicing, taxes, usage rights and advertising disclosure are the responsibility of the brand and the creator."
+        ]
+      },
+      {
+        "id": "plans",
+        "title": "Paid plans",
+        "body": [
+          "Paid plans renew monthly until cancelled. Cancelling takes effect at the end of the paid period. [Add taxes, refunds, the consumer right of withdrawal and price changes.]"
+        ]
+      },
+      {
+        "id": "liability",
+        "title": "Liability and law",
+        "body": [
+          "[Limitation of liability, governing law, competent courts and dispute resolution, to be drafted by counsel.]"
+        ]
+      }
+    ]
+  }
+}

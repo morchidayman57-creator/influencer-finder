@@ -1,0 +1,27 @@
+{
+  "title": "Notifications",
+  "markAll": "Tout marquer comme lu",
+  "empty": {
+    "title": "Rien de nouveau",
+    "body": "Vous serez prévenu ici lorsqu’une proposition évolue ou que votre compte demande votre attention."
+  },
+  "someone": "Quelqu’un",
+  "types": {
+    "collaboration_received": "{name} vous a envoyé une proposition : {campaign}",
+    "collaboration_accepted": "{name} a accepté votre proposition : {campaign}",
+    "collaboration_rejected": "{name} a refusé votre proposition : {campaign}",
+    "collaboration_negotiation": "{name} demande des modifications : {campaign}",
+    "collaboration_cancelled": "{name} a annulé une proposition : {campaign}",
+    "collaboration_completed": "{name} a marqué une collaboration comme terminée : {campaign}",
+    "collaboration_revised": "{name} a envoyé de nouvelles conditions : {campaign}",
+    "review_received": "Vous avez reçu un avis : {rating} sur 5",
+    "profile_hidden": "Notre équipe a masqué votre profil : {reason}",
+    "profile_visible": "Votre profil est de nouveau visible",
+    "report_closed": "Nous avons examiné votre signalement. Merci.",
+    "plan_granted": "Notre équipe a changé votre offre : {plan, select, pro {Pro} business {Business} other {Gratuit}}",
+    "plan_changed": "Vous avez maintenant l’offre {plan, select, pro {Pro} business {Business} other {Gratuit}}",
+    "plan_ended": "Votre offre payante a pris fin. Vous êtes sur l’offre gratuite.",
+    "payment_failed": "Votre dernier paiement a échoué. Mettez à jour votre moyen de paiement.",
+    "unknown": "Votre compte a été mis à jour"
+  }
+}

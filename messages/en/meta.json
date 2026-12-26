@@ -1,0 +1,51 @@
+{
+  "home": {
+    "title": "Influencer Finder: find creators on TikTok, Instagram and YouTube",
+    "description": "Discover influencers across TikTok, Instagram and YouTube. Connect with creators worldwide and grow your brand."
+  },
+  "explore": {
+    "title": "Explore creators",
+    "description": "Search creators by platform, category, country, language and audience size."
+  },
+  "pricing": {
+    "title": "Pricing",
+    "description": "Start for free. Upgrade for more filters, messages, campaigns and team access."
+  },
+  "how": {
+    "title": "How it works",
+    "description": "How brands find creators and agree on collaborations, step by step."
+  },
+  "about": {
+    "title": "About",
+    "description": "What Influencer Finder does, and the rules we hold ourselves to."
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Ask a question about your account, billing, safety or privacy."
+  },
+  "privacy": {
+    "title": "Privacy policy (draft)"
+  },
+  "terms": {
+    "title": "Terms of service (draft)"
+  },
+  "login": {
+    "title": "Log in"
+  },
+  "register": {
+    "title": "Create an account",
+    "description": "Join as a brand or as a creator. The free plan needs no card."
+  },
+  "forgotPassword": {
+    "title": "Forgotten password"
+  },
+  "resetPassword": {
+    "title": "Choose a new password"
+  },
+  "verifyEmail": {
+    "title": "Confirm your email"
+  },
+  "suspended": {
+    "title": "Account suspended"
+  }
+}

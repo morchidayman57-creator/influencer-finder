@@ -1,0 +1,51 @@
+{
+  "home": {
+    "title": "Influencer Finder : trouvez des créateurs sur TikTok, Instagram et YouTube",
+    "description": "Découvrez des influenceurs sur TikTok, Instagram et YouTube. Échangez avec des créateurs du monde entier et développez votre marque."
+  },
+  "explore": {
+    "title": "Explorer les créateurs",
+    "description": "Recherchez des créateurs par réseau, catégorie, pays, langue et taille d’audience."
+  },
+  "pricing": {
+    "title": "Tarifs",
+    "description": "Commencez gratuitement. Passez à une offre supérieure pour plus de filtres, de messages, de campagnes et l’accès équipe."
+  },
+  "how": {
+    "title": "Comment ça marche",
+    "description": "Comment les marques trouvent des créateurs et concluent des collaborations, étape par étape."
+  },
+  "about": {
+    "title": "À propos",
+    "description": "Ce que fait Influencer Finder, et les règles que nous nous imposons."
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Posez une question sur votre compte, la facturation, la sécurité ou la confidentialité."
+  },
+  "privacy": {
+    "title": "Politique de confidentialité (projet)"
+  },
+  "terms": {
+    "title": "Conditions d’utilisation (projet)"
+  },
+  "login": {
+    "title": "Connexion"
+  },
+  "register": {
+    "title": "Créer un compte",
+    "description": "Inscrivez-vous en tant que marque ou créateur. L’offre gratuite ne demande pas de carte bancaire."
+  },
+  "forgotPassword": {
+    "title": "Mot de passe oublié"
+  },
+  "resetPassword": {
+    "title": "Choisir un nouveau mot de passe"
+  },
+  "verifyEmail": {
+    "title": "Confirmez votre e-mail"
+  },
+  "suspended": {
+    "title": "Compte suspendu"
+  }
+}

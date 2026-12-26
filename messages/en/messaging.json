@@ -1,0 +1,28 @@
+{
+  "title": "Messages",
+  "conversations": "Conversations",
+  "choose": "Choose a conversation",
+  "with": "Conversation with {name}",
+  "history": "Message history",
+  "back": "Back to conversations",
+  "you": "You:",
+  "unread": "unread",
+  "older": "Load older messages",
+  "read": "Read",
+  "write": "Write a message",
+  "send": "Send",
+  "block": "Block",
+  "unblock": "Unblock",
+  "blockTitle": "Block {name}?",
+  "blockBody": "Neither of you will be able to write in this conversation. You can undo this.",
+  "unblockTitle": "Unblock {name}?",
+  "unblockBody": "You will both be able to write again.",
+  "blockedByMe": "You blocked this conversation. Unblock it to write.",
+  "blocked": "This conversation is closed.",
+  "empty": {
+    "title": "No conversations yet",
+    "find": "Find creators",
+    "brand": "Open a creator’s profile and choose \"Contact\" to start one.",
+    "creator": "When a brand writes to you, the conversation appears here."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Paramètres",
+  "subtitle": "Vos informations privées, votre offre et vos données.",
+  "save": "Enregistrer",
+  "saved": "Modifications enregistrées",
+  "currentPassword": "Mot de passe actuel",
+  "details": {
+    "title": "Informations personnelles",
+    "private": "Jamais affichées sur votre page publique.",
+    "phone": "Téléphone",
+    "phoneHint": "Sans indicatif, le numéro est considéré comme national.",
+    "timezone": "Fuseau horaire",
+    "currency": "Devise préférée"
+  },
+  "email": {
+    "title": "Adresse e-mail",
+    "current": "Vous vous connectez avec <b>{email}</b>.",
+    "new": "Nouvel e-mail",
+    "submit": "Changer d’e-mail",
+    "sent": "Ouvrez les liens envoyés aux deux adresses pour confirmer"
+  },
+  "password": {
+    "title": "Mot de passe",
+    "submit": "Changer le mot de passe",
+    "done": "Mot de passe modifié. Les autres appareils ont été déconnectés."
+  },
+  "data": {
+    "title": "Vos données",
+    "exportBody": "Téléchargez votre compte, profil, messages, propositions et paramètres dans un fichier JSON.",
+    "export": "Télécharger mes données",
+    "deleteBody": "Supprimer votre compte efface définitivement votre profil, vos conversations, vos propositions et vos images, et résilie une offre payante.",
+    "delete": "Supprimer mon compte",
+    "deleteTitle": "Supprimer votre compte ?",
+    "deleteWarning": "Cette action est irréversible. Les conversations disparaissent aussi pour vos interlocuteurs.",
+    "deleteConfirm": "Supprimer mon compte"
+  },
+  "nav": {
+    "label": "Tableau de bord",
+    "overview": "Vue d’ensemble",
+    "profile": "Profil public",
+    "company": "Profil d’entreprise",
+    "social": "Réseaux sociaux",
+    "collaborations": "Collaborations",
+    "messages": "Messages",
+    "settings": "Paramètres",
+    "favorites": "Favoris",
+    "campaigns": "Campagnes",
+    "notifications": "Notifications",
+    "notificationsCount": "{count, plural, =0 {Notifications} one {Notifications, # nouvelle} other {Notifications, # nouvelles}}",
+    "explore": "Explorer les créateurs",
+    "admin": "Administration",
+    "logout": "Se déconnecter",
+    "unread": "non lus"
+  },
+  "overview": {
+    "seeAll": "Tout voir",
+    "activity": "Activité récente",
+    "noActivity": "Les réponses aux propositions et autres nouvelles s’affichent ici.",
+    "messages": "Messages récents",
+    "noMessages": "Aucune conversation pour le moment."
+  }
+}

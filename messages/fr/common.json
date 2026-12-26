@@ -1,0 +1,75 @@
+{
+  "slogan": "Trouvez les créateurs idéaux. Bâtissez des partenariats solides.",
+  "skip": "Aller au contenu",
+  "optional": "facultatif",
+  "cancel": "Annuler",
+  "close": "Fermer",
+  "pagination": "Pagination",
+  "previous": "Précédent",
+  "next": "Suivant",
+  "pageOf": "Page {page} sur {pages}",
+  "imageHint": "JPEG, PNG ou WebP, 4 Mo maximum.",
+  "nav": {
+    "main": "Menu principal",
+    "home": "Accueil",
+    "explore": "Explorer les créateurs",
+    "how": "Comment ça marche",
+    "pricing": "Tarifs",
+    "dashboard": "Tableau de bord",
+    "login": "Connexion",
+    "signup": "S’inscrire",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "language": "Langue"
+  },
+  "footer": {
+    "product": "Produit",
+    "company": "Entreprise",
+    "legal": "Mentions légales",
+    "about": "À propos",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "cookies": "Cookies",
+    "terms": "Conditions",
+    "trademarks": "Sans lien avec TikTok, Instagram ou YouTube."
+  },
+  "notFound": {
+    "title": "Cette page n’existe pas",
+    "body": "Le lien est peut-être ancien, ou le créateur a retiré son profil.",
+    "explore": "Explorer les créateurs",
+    "home": "Aller à l’accueil"
+  },
+  "crash": {
+    "title": "Cette page n’a pas pu être chargée",
+    "body": "Rien n’a été modifié de notre côté. Réessayez, et contactez-nous si le problème persiste.",
+    "reference": "Référence : {id}",
+    "retry": "Réessayer"
+  },
+  "chart": {
+    "table": "Afficher en tableau",
+    "date": "Date"
+  },
+  "report": {
+    "trigger": "Signaler",
+    "title": {
+      "creator_profile": "Signaler ce profil",
+      "brand_profile": "Signaler cette entreprise",
+      "message": "Signaler ce message",
+      "review": "Signaler cet avis"
+    },
+    "body": "Notre équipe reçoit une copie du contenu signalé. L’autre personne ne saura pas qui l’a signalée.",
+    "reason": "Motif",
+    "choose": "Choisissez un motif",
+    "details": "Que s’est-il passé ?",
+    "send": "Envoyer le signalement",
+    "sent": "Signalement envoyé",
+    "reasons": {
+      "spam": "Spam",
+      "scam": "Arnaque",
+      "harassment": "Harcèlement",
+      "fraud": "Faux profil ou faux chiffres",
+      "inappropriate": "Contenu inapproprié",
+      "other": "Autre"
+    }
+  }
+}
