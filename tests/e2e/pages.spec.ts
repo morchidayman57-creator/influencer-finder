@@ -18,7 +18,7 @@ test("unknown pages and creators answer 404", async ({ page }) => {
 });
 
 test("dashboards load cleanly for every role", async ({ page, account }) => {
-  const { login } = await import("./helpers");
+  const { login, PASSWORD } = await import("./helpers");
   const creator = await account("creator", { plan: "pro" }), brand = await account("brand", { plan: "business", staff: true });
   const visit = async (paths: string[]) => {
     for (const path of paths) {
@@ -31,7 +31,7 @@ test("dashboards load cleanly for every role", async ({ page, account }) => {
   await visit(["", "/profile", "/social-accounts", "/messages", "/collaborations", "/settings"].map((p) => `/dashboard/creator${p}`));
   await visit(["/dashboard/notifications", "/fr/dashboard/creator"]);
   await page.context().clearCookies();
-  await login(page, brand.email);
+  await login(page, brand.email, PASSWORD, brand.secret);
   await visit(["", "/profile", "/favorites", "/messages", "/campaigns", "/campaigns/new", "/collaborations", "/collaborations/new", "/settings"].map((p) => `/dashboard/brand${p}`));
   await visit(["", "/users", "/moderation", "/reports", "/subscriptions", "/support", "/audit"].map((p) => `/admin${p}`));
 });

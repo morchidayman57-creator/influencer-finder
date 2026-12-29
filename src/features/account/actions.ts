@@ -9,7 +9,9 @@ import { routing } from "@/i18n/routing";
 import { databaseFailure, failure, parseForm, success, type ActionState } from "@/lib/action";
 import { getAccount, requireAccount } from "@/lib/auth";
 import { SITE_URL } from "@/lib/env";
-import { rateLimit } from "@/lib/security/rate-limit";
+import { refuseNewPassword } from "@/lib/security/breached";
+import { passwordIsCorrect } from "@/lib/security/confirm-password";
+import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { country, currency, email, name, parsePhone, password } from "@/lib/validation/fields";
 import { deleteAccount } from "./delete-account";
@@ -37,12 +39,6 @@ export async function updateDetails(_: ActionState, form: FormData): Promise<Act
   return success();
 }
 
-/** Confirms that the person at the keyboard knows the password before a sensitive change. */
-async function passwordIsCorrect(address: string, value: FormDataEntryValue | null) {
-  if (typeof value !== "string" || !value || !(await rateLimit("confirm-password", 10, 900, address))) return false;
-  return !(await (await createClient()).auth.signInWithPassword({ email: address, password: value })).error;
-}
-
 export async function changeEmail(_: ActionState, form: FormData): Promise<ActionState> {
   const account = await requireAccount();
   const { data, failed } = parseForm(z.object({ email, current_password: z.string() }), form);
@@ -58,10 +54,15 @@ export async function changePassword(_: ActionState, form: FormData): Promise<Ac
   const { data, failed } = parseForm(z.object({ current_password: z.string(), password }), form);
   if (failed) return failed;
   if (!(await passwordIsCorrect(account.email, data.current_password))) return failure("check_fields", { current_password: "wrong_password" });
-  const supabase = await createClient();
-  const { error } = await supabase.auth.updateUser({ password: data.password });
-  if (error) return failure(error.code === "same_password" ? "same_password" : "unexpected");
-  await supabase.auth.signOut({ scope: "others" });
+  if (data.password === data.current_password) return failure("check_fields", { password: "same_password" });
+  const refused = await refuseNewPassword(data.password, [account.profile.first_name, account.profile.last_name, account.email]);
+  if (refused) return failure("check_fields", { password: refused });
+  const admin = createAdminClient();
+  if (!admin) return failure("service_unavailable");
+  // The current password was checked above, so the change does not depend on how old this session is.
+  const { error } = await admin.auth.admin.updateUserById(account.id, { password: data.password });
+  if (error) { console.error("password change failed", error.code); return failure(error.code === "weak_password" ? "password_weak" : "unexpected"); }
+  await (await createClient()).auth.signOut({ scope: "others" });
   return success();
 }
 

@@ -60,12 +60,12 @@ test("a forgotten password is replaced through the emailed link, in French", asy
   expect(subject).toBe("Réinitialisez votre mot de passe");
   await page.goto(link);
   await expect(page).toHaveURL(/\/fr\/reset-password/);
-  await page.getByLabel("Nouveau mot de passe", { exact: true }).fill("another-horse-8");
-  await page.getByLabel("Répétez le nouveau mot de passe").fill("another-horse-8");
+  await page.getByLabel("Nouveau mot de passe", { exact: true }).fill("Another-kettle-84");
+  await page.getByLabel("Répétez le nouveau mot de passe").fill("Another-kettle-84");
   await page.getByRole("button", { name: "Enregistrer le mot de passe" }).click();
   await page.waitForURL(/\/fr\/dashboard\//);
   await page.context().clearCookies();
-  await login(page, brand.email, "another-horse-8");
+  await login(page, brand.email, "Another-kettle-84");
   await page.goto(link); // a link works once
   await expect(page).toHaveURL(/login\?error=link/);
 });

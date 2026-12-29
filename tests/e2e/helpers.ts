@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { createClient } from "@supabase/supabase-js";
 import { expect, test as base, type Page } from "@playwright/test";
 import type { Database } from "../../src/types/database";
+import { totp } from "../totp";
 
 if (existsSync(".env.local")) {
   for (const line of readFileSync(".env.local", "utf8").split("\n")) {
@@ -14,18 +15,20 @@ if (!url || !["127.0.0.1", "localhost"].includes(new URL(url).hostname)) throw n
 export const admin = createClient<Database>(url, process.env.SUPABASE_SECRET_KEY!, { auth: { persistSession: false, autoRefreshToken: false } });
 const MAILPIT = process.env.MAILPIT_URL ?? "http://127.0.0.1:54324";
 
-export const PASSWORD = "correct-horse-7";
+export const PASSWORD = "Correct-horse-72";
 export const uid = () => crypto.randomUUID().slice(0, 8);
-type Account = { id: string; email: string; username: string };
+type Account = { id: string; email: string; username: string; secret?: string };
 
-type Fixtures = { account: (type: "creator" | "brand", options?: { plan?: "pro" | "business"; staff?: boolean; blank?: boolean; locale?: string }) => Promise<Account>; problems: string[] };
+type Fixtures = { account: (type: "creator" | "brand", options?: { plan?: "pro" | "business"; staff?: boolean; twoStep?: boolean; blank?: boolean; locale?: string }) => Promise<Account>; problems: string[] };
 export const test = base.extend<Fixtures>({
   /** Ready-made accounts, removed after the test. */
   account: async ({}, provide) => {
     const created: string[] = [];
     await provide(async (type, options = {}) => {
       const email = `${type}-${uid()}@e2e.invalid`, username = `e2e${uid()}`;
-      const { data, error } = await admin.auth.admin.createUser({ email, password: PASSWORD, email_confirm: true, user_metadata: { account_type: type, first_name: "Sam", last_name: "Tester", country: "FR", date_of_birth: "1990-01-01", terms_accepted: "true", locale: options.locale ?? "en" } });
+      const ticket = await admin.rpc("open_signup", { p_email: email });
+      if (ticket.error) throw ticket.error;
+      const { data, error } = await admin.auth.admin.createUser({ email, password: PASSWORD, email_confirm: true, user_metadata: { account_type: type, first_name: "Sam", last_name: "Tester", country: "FR", date_of_birth: "1990-01-01", terms_accepted: "true", locale: options.locale ?? "en", signup_ticket: ticket.data } });
       if (error) throw error;
       const id = data.user.id;
       created.push(id);
@@ -40,7 +43,7 @@ export const test = base.extend<Fixtures>({
       }
       if (options.plan) must(await admin.from("subscriptions").upsert({ user_id: id, plan: options.plan, status: "active", source: "manual" }));
       if (options.staff) must(await admin.from("admin_users").insert({ user_id: id }));
-      return { id, email, username };
+      return { id, email, username, secret: options.staff || options.twoStep ? await protect(email) : undefined };
     });
     await Promise.all(created.map((id) => admin.auth.admin.deleteUser(id)));
   },
@@ -55,11 +58,29 @@ export const test = base.extend<Fixtures>({
 });
 export { expect };
 
-export async function login(page: Page, email: string, password = PASSWORD) {
+/** Turns on two-step verification and returns the authenticator app's secret. */
+async function protect(email: string): Promise<string> {
+  const { auth } = createClient(url, process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY!, { auth: { persistSession: false, autoRefreshToken: false } });
+  const signedIn = await auth.signInWithPassword({ email, password: PASSWORD });
+  if (signedIn.error) throw signedIn.error;
+  const { data, error } = await auth.mfa.enroll({ factorType: "totp", friendlyName: "Test" });
+  if (error) throw error;
+  const confirmed = await auth.mfa.challengeAndVerify({ factorId: data.id, code: totp(data.totp.secret) });
+  if (confirmed.error) throw confirmed.error;
+  await auth.signOut({ scope: "local" });
+  return data.totp.secret;
+}
+
+export async function login(page: Page, email: string, password = PASSWORD, secret?: string) {
   await page.goto("/login");
   await page.getByLabel("Email").fill(email);
   await page.getByLabel("Password", { exact: true }).fill(password);
   await page.getByRole("button", { name: "Log in" }).click();
+  if (secret) {
+    await page.waitForURL(/\/two-factor/);
+    await page.getByLabel("6-digit code").fill(totp(secret));
+    await page.getByRole("button", { name: "Finish logging in" }).click();
+  }
   await page.waitForURL(/\/dashboard\//);
 }
 

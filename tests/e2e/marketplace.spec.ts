@@ -1,14 +1,14 @@
-import { expect, login, test } from "./helpers";
+import { expect, login, PASSWORD, test } from "./helpers";
 
 test("filters combine, live in the address and can be reset", async ({ page }) => {
   await page.goto("/explore");
   const count = page.getByRole("status").filter({ hasText: "creator" });
-  const all = await count.innerText();
+  await expect(count).toHaveText(/^\d{2,} creators/); // other tests add creators meanwhile, so no exact number
   await page.getByRole("combobox", { name: "Platform" }).selectOption("youtube");
   await expect(page).toHaveURL(/platform=youtube/);
   await page.getByLabel("Category").selectOption("gaming");
   await expect(page).toHaveURL(/category=gaming/);
-  await expect(count).not.toHaveText(all);
+  await expect(count).toHaveText(/^\d creators?\b/);
   await page.getByLabel("Country").selectOption("JP");
   await expect(page.getByRole("link", { name: "Jun Takeda" })).toBeVisible();
   await page.reload();
@@ -16,7 +16,8 @@ test("filters combine, live in the address and can be reset", async ({ page }) =
   await page.getByLabel("Country").selectOption("PL");
   await expect(page.getByText("No creator matches all of these")).toBeVisible();
   await page.getByRole("button", { name: "Reset filters" }).first().click();
-  await expect(count).toHaveText(all);
+  await expect(page).toHaveURL(/\/explore$/);
+  await expect(count).toHaveText(/^\d{2,} creators/);
   await expect(page.getByLabel("Min. budget")).toBeDisabled();
 });
 
@@ -68,7 +69,7 @@ test("an administrator reviews a report and suspends the account", async ({ page
   await reporter.getByRole("button", { name: "Send report" }).click();
   await expect(reporter.getByText("Report sent")).toBeVisible();
 
-  await login(page, staff.email);
+  await login(page, staff.email, PASSWORD, staff.secret);
   await page.goto("/admin/reports");
   await expect(page.getByText(`@${creator.username}`).first()).toBeVisible();
   await page.goto(`/admin/users?q=${creator.username}`);
@@ -90,7 +91,7 @@ test("the contact form reaches the support inbox", async ({ page, account }) => 
   await page.getByLabel("Message").fill(`${subject}: how do invoices work?`);
   await page.getByRole("button", { name: "Send message" }).click();
   await expect(page.getByText("Message sent")).toBeVisible();
-  await login(page, staff.email);
+  await login(page, staff.email, PASSWORD, staff.secret);
   await page.goto("/admin/support");
   await expect(page.getByText(subject)).toBeVisible();
 });

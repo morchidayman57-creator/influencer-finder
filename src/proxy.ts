@@ -3,6 +3,8 @@ import createIntlMiddleware from "next-intl/middleware";
 import { NextResponse, type NextRequest } from "next/server";
 import { routing } from "@/i18n/routing";
 import { SUPABASE_KEY, SUPABASE_URL, isSupabaseConfigured } from "@/lib/env";
+import { contentSecurityPolicy } from "@/lib/security/csp";
+import { forwardAgent, SESSION_COOKIE } from "@/lib/supabase/cookies";
 
 const handleI18n = createIntlMiddleware(routing);
 
@@ -12,6 +14,8 @@ export async function proxy(request: NextRequest) {
 
   if (isSupabaseConfigured) {
     const supabase = createServerClient(SUPABASE_URL, SUPABASE_KEY, {
+      cookieOptions: SESSION_COOKIE,
+      global: forwardAgent(request.headers.get("user-agent")),
       cookies: {
         getAll: () => request.cookies.getAll(),
         setAll: (list) => {
@@ -26,6 +30,10 @@ export async function proxy(request: NextRequest) {
     signedIn = Boolean(data?.claims);
   }
 
+  // Next.js reads the nonce from this request header and puts it on its own scripts.
+  const policy = contentSecurityPolicy(btoa(crypto.randomUUID()));
+  request.headers.set("content-security-policy", policy);
+
   // A first, cheap gate. Pages and database policies make the real decision.
   const path = request.nextUrl.pathname.replace(/^\/fr(?=\/|$)/, "") || "/";
   let response: NextResponse;
@@ -36,6 +44,7 @@ export async function proxy(request: NextRequest) {
   } else {
     response = handleI18n(request);
   }
+  response.headers.set("content-security-policy", policy);
   for (const { name, value, options } of refreshed) response.cookies.set(name, value, options);
   return response;
 }

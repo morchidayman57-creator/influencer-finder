@@ -47,5 +47,8 @@
   },
   "suspended": {
     "title": "Compte suspendu"
+  },
+  "twoFactor": {
+    "title": "Saisissez votre code"
   }
 }

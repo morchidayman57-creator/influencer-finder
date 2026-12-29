@@ -3,11 +3,13 @@ import { randomUUID } from "node:crypto";
 import sharp from "sharp";
 import { detectImage, MAX_IMAGE_BYTES } from "@/lib/security/image";
 import type { Bucket } from "@/lib/storage";
+import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 
 /**
  * Checks the real file type, then re-encodes the picture. Re-encoding removes location data and
- * anything hidden in the file, and caps its size. Storage policies limit each user to their own folder.
+ * anything hidden in the file, and caps its size. Only this server may add files, so none skips these checks.
+ * Callers pass the id of the signed-in account, which is also the name of its folder.
  */
 export async function storeImage(bucket: Bucket, userId: string, value: FormDataEntryValue | null, width = 1200):
   Promise<{ path: string; error?: undefined } | { path?: undefined; error: string }> {
@@ -22,7 +24,9 @@ export async function storeImage(bucket: Bucket, userId: string, value: FormData
     return { error: "file_type" };
   }
   const path = `${userId}/${randomUUID()}.webp`;
-  const { error } = await (await createClient()).storage.from(bucket).upload(path, output, { contentType: "image/webp", cacheControl: "31536000" });
+  const admin = createAdminClient();
+  if (!admin) return { error: "service_unavailable" };
+  const { error } = await admin.storage.from(bucket).upload(path, output, { contentType: "image/webp", cacheControl: "31536000" });
   if (error) {
     console.error("upload failed", error.message);
     return { error: "upload_failed" };

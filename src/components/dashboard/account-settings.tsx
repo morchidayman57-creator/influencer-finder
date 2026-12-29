@@ -4,13 +4,15 @@ import { buttonClass } from "@/components/ui/button";
 import { ConfirmAction } from "@/components/ui/dialog";
 import { ActionForm, SelectField, SubmitButton, TextField } from "@/components/ui/form";
 import { Card, CardTitle, PageHeader } from "@/components/ui/misc";
+import { PasswordField } from "@/components/ui/password-field";
 import { changeEmail, changePassword, deleteOwnAccount, updateDetails } from "@/features/account/actions";
 import type { Account } from "@/lib/auth";
 import { COUNTRIES, CURRENCIES } from "@/lib/constants";
 import { countryOptions, currencyOptions } from "@/lib/format";
 import { BillingCard } from "./billing-card";
+import { SecurityCard } from "./security-card";
 
-export async function AccountSettings({ account, checkoutDone }: { account: Account; checkoutDone: boolean }) {
+export async function AccountSettings({ account, checkoutDone, protect }: { account: Account; checkoutDone: boolean; protect?: string }) {
   const [t, a, locale] = await Promise.all([getTranslations("account"), getTranslations("auth.fields"), getLocale()]);
   const p = account.profile;
   const zones = ["UTC", ...Intl.supportedValuesOf("timeZone").filter((z) => z !== "UTC")];
@@ -34,6 +36,8 @@ export async function AccountSettings({ account, checkoutDone }: { account: Acco
           </ActionForm>
         </Card>
 
+        <SecurityCard account={account} reason={protect} />
+
         <BillingCard account={account} checkoutDone={checkoutDone} />
 
         <Card>
@@ -42,7 +46,7 @@ export async function AccountSettings({ account, checkoutDone }: { account: Acco
           <ActionForm action={changeEmail} success={t("email.sent")} resetOnSuccess className="space-y-5">
             <div className="grid gap-5 sm:grid-cols-2">
               <TextField name="email" type="email" label={t("email.new")} autoComplete="email" required />
-              <TextField name="current_password" type="password" label={t("currentPassword")} autoComplete="current-password" required />
+              <PasswordField name="current_password" label={t("currentPassword")} autoComplete="current-password" required />
             </div>
             <SubmitButton variant="secondary">{t("email.submit")}</SubmitButton>
           </ActionForm>
@@ -52,8 +56,8 @@ export async function AccountSettings({ account, checkoutDone }: { account: Acco
           <CardTitle>{t("password.title")}</CardTitle>
           <ActionForm action={changePassword} success={t("password.done")} resetOnSuccess className="space-y-5">
             <div className="grid gap-5 sm:grid-cols-2">
-              <TextField name="current_password" type="password" label={t("currentPassword")} autoComplete="current-password" required />
-              <TextField name="password" type="password" label={a("newPassword")} hint={a("passwordHint")} autoComplete="new-password" required />
+              <PasswordField name="current_password" label={t("currentPassword")} autoComplete="current-password" required />
+              <PasswordField name="password" label={a("newPassword")} autoComplete="new-password" rules personal={[p.first_name, p.last_name, account.email]} required />
             </div>
             <SubmitButton variant="secondary">{t("password.submit")}</SubmitButton>
           </ActionForm>
@@ -69,7 +73,7 @@ export async function AccountSettings({ account, checkoutDone }: { account: Acco
             <div className="border-t border-line pt-5">
               <p className="mb-3 text-sm text-slate">{t("data.deleteBody")}</p>
               <ConfirmAction action={deleteOwnAccount} trigger={t("data.delete")} title={t("data.deleteTitle")} description={t("data.deleteWarning")} confirm={t("data.deleteConfirm")} triggerProps={{ size: "md" }}>
-                <TextField name="current_password" type="password" label={t("currentPassword")} autoComplete="current-password" required />
+                <PasswordField name="current_password" label={t("currentPassword")} autoComplete="current-password" required />
               </ConfirmAction>
             </div>
           </div>

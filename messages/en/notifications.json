@@ -22,6 +22,12 @@
     "plan_changed": "You are now on the {plan, select, pro {Pro} business {Business} other {Free}} plan",
     "plan_ended": "Your paid plan has ended. You are on Free.",
     "payment_failed": "Your last payment failed. Update your payment method.",
+    "security_password": "Your password was changed. If this was not you, reset it now.",
+    "security_email": "The email address of your account was changed",
+    "security_two_step_on": "Two-step verification was turned on",
+    "security_two_step_off": "Two-step verification was turned off. If this was not you, change your password.",
+    "security_sign_in": "New login to your account: {device}. If this was not you, change your password.",
     "unknown": "Your account was updated"
-  }
+  },
+  "someDevice": "an unknown device"
 }

@@ -58,18 +58,18 @@ export function SubmitButton({ children, ...props }: ComponentProps<typeof Butto
   return <Button type="submit" pending={pending} {...props}>{children}</Button>;
 }
 
-type FieldProps = { name: string; label: string; hint?: ReactNode; className?: string; optional?: boolean };
+export type FieldProps = { name: string; label: string; hint?: ReactNode; className?: string; optional?: boolean };
 
-const control = "w-full rounded-control border border-field/70 bg-white px-3.5 text-[0.95rem] text-ink transition-colors placeholder:text-field hover:border-field aria-invalid:border-bad focus-visible:border-iris focus-visible:outline-offset-0";
+export const control = "w-full rounded-control border border-field/70 bg-white px-3.5 text-[0.95rem] text-ink transition-colors placeholder:text-field hover:border-field aria-invalid:border-bad focus-visible:border-iris focus-visible:outline-offset-0";
 
-function useField(name: string) {
+export function useField(name: string) {
   const id = useId();
   const { state } = useContext(FormContext);
   const error = state.fieldErrors?.[name.replace("[]", "")];
   return { id, error, aria: { id, "aria-invalid": error ? true : undefined, "aria-describedby": `${id}-hint` } as const };
 }
 
-function Shell({ id, label, hint, error, className, optional, children }: Omit<FieldProps, "name"> & { id: string; error?: string; children: ReactNode }) {
+export function Shell({ id, label, hint, error, className, optional, children }: Omit<FieldProps, "name"> & { id: string; error?: string; children: ReactNode }) {
   const t = useTranslations();
   return (
     <div className={cn("flex min-w-0 flex-col gap-1.5", className)}>

@@ -1,5 +1,6 @@
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { afterAll } from "vitest";
+import { totp } from "../totp";
 import type { Database } from "@/types/database";
 
 export type Db = SupabaseClient<Database>;
@@ -14,18 +15,40 @@ const created: string[] = [];
 afterAll(async () => { await Promise.all(created.map((id) => admin.auth.admin.deleteUser(id))); });
 
 export const uid = () => crypto.randomUUID().slice(0, 8);
-export const PASSWORD = "correct-horse-7";
+export const PASSWORD = "Correct-horse-72";
 export const metadata = (type: string, over = {}) => ({ account_type: type, first_name: "Test", last_name: "Person", country: "FR", date_of_birth: "1990-01-01", terms_accepted: "true", locale: "en", ...over });
+
+/** What our server asks for before each registration. */
+export const ticket = async (email: string) => ok(await admin.rpc("open_signup", { p_email: email }));
 
 export async function user(type: "creator" | "brand", over = {}): Promise<User> {
   const email = `${type}-${uid()}@test.invalid`;
-  const { data, error } = await admin.auth.admin.createUser({ email, password: PASSWORD, email_confirm: true, user_metadata: metadata(type, over) });
+  const { data, error } = await admin.auth.admin.createUser({ email, password: PASSWORD, email_confirm: true, user_metadata: { ...metadata(type, over), signup_ticket: await ticket(email) } });
   if (error) throw error;
   created.push(data.user.id);
   const db = anonymous();
   const { error: failed } = await db.auth.signInWithPassword({ email, password: PASSWORD });
   if (failed) throw failed;
   return { id: data.user.id, email, db };
+}
+
+/** Turns on two-step verification. The session it is done from is upgraded. Returns the app's secret. */
+export async function protect(u: User): Promise<{ factor: string; secret: string }> {
+  const { data, error } = await u.db.auth.mfa.enroll({ factorType: "totp", friendlyName: "Test" });
+  if (error) throw error;
+  await secondStep(u.db, data.id, data.totp.secret);
+  return { factor: data.id, secret: data.totp.secret };
+}
+export async function secondStep(db: Db, factor: string, secret: string) {
+  const { error } = await db.auth.mfa.challengeAndVerify({ factorId: factor, code: totp(secret) });
+  if (error) throw error;
+}
+/** An administrator who finished signing in with a code. */
+export async function staff(): Promise<User> {
+  const u = await user("brand");
+  ok(await admin.from("admin_users").insert({ user_id: u.id }));
+  await protect(u);
+  return u;
 }
 
 export async function brand(plan?: "pro" | "business"): Promise<User> {
@@ -48,9 +71,9 @@ export async function creator(o: CreatorOptions = {}): Promise<User & { username
   return { ...u, username };
 }
 
-export function ok<T>(result: { data: T; error: { message: string } | null }): NonNullable<T> {
+export function ok<R extends { data: unknown; error: { message: string } | null }>(result: R): NonNullable<R["data"]> {
   if (result.error) throw new Error(result.error.message);
-  return result.data as NonNullable<T>;
+  return result.data as NonNullable<R["data"]>;
 }
 /** The error code raised by the database, or null when the call went through. */
 export const code = (result: { error: { message: string } | null }) => result.error?.message ?? null;

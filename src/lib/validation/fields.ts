@@ -1,12 +1,18 @@
 import { parsePhoneNumberFromString, type CountryCode } from "libphonenumber-js";
 import { z } from "zod";
 import { COUNTRIES, CURRENCIES } from "@/lib/constants";
+import { passwordProblem } from "@/lib/security/password";
 
 // Messages are keys under "errors" in the message files.
 export const name = z.string({ error: "required" }).trim().min(1, "required").max(80, "too_long");
 export const email = z.string({ error: "required" }).trim().toLowerCase().max(254, "too_long").pipe(z.email("email_invalid"));
-export const password = z.string({ error: "required" }).min(10, "password_short").max(72, "too_long")
-  .regex(/[a-zA-Z]/, "password_weak").regex(/\d/, "password_weak");
+/** A new password. Names, email and known leaks are checked afterwards, by refuseNewPassword. */
+export const password = z.string({ error: "required" }).min(1, "required").max(200, "too_long").superRefine((value, ctx) => {
+  const problem = passwordProblem(value);
+  if (problem) ctx.addIssue({ code: "custom", message: problem });
+});
+/** Six digits from an authenticator app, however they are spaced. */
+export const oneTimeCode = z.string({ error: "required" }).transform((v) => v.replace(/\s/g, "")).pipe(z.string().regex(/^\d{6}$/, "code_invalid"));
 export const country = z.string({ error: "required" }).refine((v) => COUNTRIES.includes(v), "required");
 export const currency = z.enum(CURRENCIES, { error: "required" });
 export const isoDate = z.string({ error: "required" }).regex(/^\d{4}-\d{2}-\d{2}$/, "date_invalid")

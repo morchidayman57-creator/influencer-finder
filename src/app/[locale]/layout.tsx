@@ -19,6 +19,8 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Pr
     title: { default: "Influencer Finder", template: "%s | Influencer Finder" },
   };
 }
+/** The security policy gives each answer its own nonce, so no page can be prepared in advance. */
+export const dynamic = "force-dynamic";
 export const viewport: Viewport = { themeColor: "#101426" };
 
 export default async function LocaleLayout({ children, params }: LayoutProps<"/[locale]">) {

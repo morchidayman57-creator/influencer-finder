@@ -47,5 +47,8 @@
   },
   "suspended": {
     "title": "Account suspended"
+  },
+  "twoFactor": {
+    "title": "Enter your code"
   }
 }

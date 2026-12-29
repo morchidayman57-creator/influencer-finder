@@ -18,8 +18,8 @@ if (!url || !secret || !["127.0.0.1", "localhost"].includes(new URL(url).hostnam
 }
 
 const db = createClient(url, secret, { auth: { persistSession: false, autoRefreshToken: false } });
-const alphabet = "abcdefghjkmnpqrstuvwxyz23456789";
-const password = () => `${Array.from({ length: 14 }, () => alphabet[randomInt(alphabet.length)]).join("")}a7`;
+const alphabet = "abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789";
+const password = () => `${Array.from({ length: 14 }, () => alphabet[randomInt(alphabet.length)]).join("")}-aB7`;
 const must = ({ data, error }) => { if (error) throw error; return data; };
 
 const accounts = [
@@ -33,9 +33,10 @@ for (const account of accounts) {
   const existing = users.find((u) => u.email === account.email);
   if (existing) must(await db.auth.admin.deleteUser(existing.id));
   const secretWord = password();
+  const ticket = must(await db.rpc("open_signup", { p_email: account.email }));
   const { user } = must(await db.auth.admin.createUser({
     email: account.email, password: secretWord, email_confirm: true,
-    user_metadata: { account_type: account.type, first_name: account.first, last_name: account.last, country: account.country, date_of_birth: "1992-03-04", terms_accepted: "true", locale: "en" },
+    user_metadata: { account_type: account.type, first_name: account.first, last_name: account.last, country: account.country, date_of_birth: "1992-03-04", terms_accepted: "true", locale: "en", signup_ticket: ticket },
   }));
   if (account.email.startsWith("brand")) {
     must(await db.from("brand_profiles").update({ company_name: "Demo Outdoor Co.", industry: "retail" }).eq("user_id", user.id));

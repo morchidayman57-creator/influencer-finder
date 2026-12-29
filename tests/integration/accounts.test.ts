@@ -1,13 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { admin, anonymous, brand, code, creator, metadata, ok, PASSWORD, uid, user } from "./helpers";
+import { admin, anonymous, brand, code, creator, metadata, ok, PASSWORD, ticket, uid, user } from "./helpers";
 
-const signUp = (data: object) => anonymous().auth.signUp({ email: `new-${uid()}@test.invalid`, password: PASSWORD, options: { data } });
+const signUp = async (data: object) => {
+  const email = `new-${uid()}@test.invalid`;
+  return anonymous().auth.signUp({ email, password: PASSWORD, options: { data: { ...data, signup_ticket: await ticket(email) } } });
+};
 
 describe("registration", () => {
   it("needs a confirmed email before the first login", async () => {
     const email = `new-${uid()}@test.invalid`;
     const db = anonymous();
-    const { data, error } = await db.auth.signUp({ email, password: PASSWORD, options: { data: metadata("creator") } });
+    const { data, error } = await db.auth.signUp({ email, password: PASSWORD, options: { data: { ...metadata("creator"), signup_ticket: await ticket(email) } } });
     expect(error).toBeNull();
     expect(data.session).toBeNull();
     expect((await db.auth.signInWithPassword({ email, password: PASSWORD })).error?.code).toBe("email_not_confirmed");

@@ -20,7 +20,8 @@
           "Données de profil créateur que vous publiez : nom affiché, nom d’utilisateur, photo, présentation, catégories, langues, tarifs, portfolio, réseaux sociaux et leurs statistiques.",
           "Données d’entreprise, visibles seulement par les créateurs que la marque a contactés et par son équipe.",
           "Messages, propositions, avis, signalements et demandes d’assistance.",
-          "Vues de profil, comptées avec un code dérivé de l’adresse IP et du navigateur du visiteur. Ce code change chaque jour et ne nous permet pas en pratique de retrouver l’adresse."
+          "Vues de profil, comptées avec un code dérivé de l’adresse IP et du navigateur du visiteur. Ce code change chaque jour et ne nous permet pas en pratique de retrouver l’adresse.",
+          "Données de sécurité : le navigateur et l’adresse IP de chaque connexion, conservés avec votre session pour que vous puissiez voir et fermer vos connexions dans les Paramètres."
         ]
       },
       {
@@ -28,7 +29,8 @@
         "title": "Finalités et bases légales",
         "body": [
           "Pour fournir le service auquel vous vous êtes inscrit (contrat), prévenir les abus et sécuriser les comptes (intérêt légitime), et respecter des obligations légales comme la comptabilité. [Confirmer chaque base légale.]",
-          "Votre date de naissance sert uniquement à vérifier que vous êtes majeur."
+          "Votre date de naissance sert uniquement à vérifier que vous êtes majeur.",
+          "Lorsque vous choisissez un mot de passe, nous vérifions qu’il ne figure pas dans les listes publiques de mots de passe divulgués tenues par Have I Been Pwned. Nous n’envoyons que les cinq premiers caractères d’une forme codée, jamais le mot de passe, votre nom ni votre e-mail."
         ]
       },
       {
@@ -65,7 +67,7 @@
         "id": "cookies",
         "title": "Cookies",
         "body": [
-          "Nous utilisons uniquement les cookies nécessaires au site : votre session, votre langue et un cookie de sécurité de dix minutes lorsque vous connectez un réseau social. Nous n’utilisons aucun cookie publicitaire ou de mesure d’audience, d’où l’absence de bandeau. Si cela change, votre consentement sera demandé avant."
+          "Nous utilisons uniquement les cookies nécessaires au site : votre session, votre langue, un cookie d’un an qui reconnaît ce navigateur pour vous signaler les connexions depuis un nouvel appareil, un cookie d’un jour le temps de confirmer votre e-mail et un cookie de sécurité de dix minutes lorsque vous connectez un réseau social. Nous n’utilisons aucun cookie publicitaire ou de mesure d’audience, d’où l’absence de bandeau. Si cela change, votre consentement sera demandé avant."
         ]
       }
     ]

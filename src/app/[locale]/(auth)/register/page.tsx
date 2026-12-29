@@ -2,6 +2,7 @@ import { Building2, Clapperboard } from "lucide-react";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { ActionForm, Checkbox, SelectField, SubmitButton, TextField } from "@/components/ui/form";
+import { PasswordField } from "@/components/ui/password-field";
 import { register } from "@/features/auth/actions";
 import { Link } from "@/i18n/navigation";
 import { COUNTRIES } from "@/lib/constants";
@@ -41,7 +42,8 @@ export default async function RegisterPage({ params, searchParams }: PageProps<"
           <TextField name="last_name" label={t("fields.lastName")} autoComplete="family-name" required />
         </div>
         <TextField name="email" type="email" label={t("fields.email")} autoComplete="email" required />
-        <TextField name="password" type="password" label={t("fields.password")} autoComplete="new-password" hint={t("fields.passwordHint")} required />
+        <PasswordField name="password" label={t("fields.password")} autoComplete="new-password" rules personalFields={["first_name", "last_name", "email"]} required />
+        <div className="absolute -left-[9999px]" aria-hidden><label>Leave this box empty<input name="leave_empty" tabIndex={-1} autoComplete="off" /></label></div>
         <div className="grid gap-5 sm:grid-cols-2">
           <SelectField name="country" label={t("fields.country")} placeholder={t("fields.choose")} options={countryOptions(locale, COUNTRIES)} autoComplete="country" required />
           <TextField name="date_of_birth" type="date" label={t("fields.dateOfBirth")} autoComplete="bday" required />

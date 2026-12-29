@@ -1,11 +1,11 @@
 import Stripe from "stripe";
 import { beforeAll, describe, expect, it, vi } from "vitest";
 import { effectivePlan } from "@/lib/plans";
-import { admin, anonymous, brand, code, creator, ok, uid, user, type User } from "./helpers";
+import { admin, anonymous, brand, code, creator, ok, uid, type User, staff as newStaff } from "./helpers";
 
 describe("administration", () => {
   let staff: User;
-  beforeAll(async () => { staff = await user("brand"); ok(await admin.from("admin_users").insert({ user_id: staff.id })); });
+  beforeAll(async () => { staff = await newStaff(); });
 
   it("is closed to everyone else", async () => {
     const [b, c] = await Promise.all([brand(), creator()]);

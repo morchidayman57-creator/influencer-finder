@@ -176,16 +176,28 @@ Do not run `supabase config push`: it would copy the localhost addresses to prod
 
 ## Security
 
+**Accounts**
+- Passwords need 12 characters, upper and lower case, a digit and a symbol, must not be easy to guess (names, common words, keyboard runs), and must not appear in known leaks. The leak check sends Have I Been Pwned the first five characters of a hash, never the password. If that service is down, registration goes on.
+- The database refuses new accounts that did not come through the site's own registration, so the public Supabase key cannot be used to get around these rules. A new registration also replaces one that was never confirmed, so nobody can reserve someone else's address with a password of their own.
+- Two-step verification with an authenticator app and eight single-use recovery codes. Until the code is given, the database API, stored files and live updates answer nothing. Administrators must turn it on.
+- People see the devices that are logged in and can log them out, which takes effect at once. They are notified of new devices and of password, email and two-step changes.
+- Changing a password needs the current one or a link emailed within the last hour, and logs out other devices.
+- Limits on login, codes, registration, recovery, messages, reports and contact.
+
+**Site**
+- Session cookies cannot be read by scripts. The browser holds a short-lived token only for live updates, in memory.
+- The content security policy allows only scripts that carry a nonce made for each request. Pages are therefore rendered on demand.
+- Images can be added only by the server, which identifies them by their bytes and re-encodes them (this strips location data).
 - Row-level security on every table, and column-level grants. Users cannot change their status, type, plan, birth date or verification labels.
-- Email confirmation, 10-character passwords, and rate limits on login, registration, recovery, messages, reports and contact.
 - The birth date is removed from session tokens by a database trigger.
-- Images are identified by their bytes, re-encoded (which strips location data) and stored in the owner's folder.
 - Stripe events are verified by signature, applied once, and ignored when older than what is stored.
 - Social tokens are encrypted with AES-256-GCM and readable only by the server.
 - An answer to a proposal applies only to the version the person was looking at.
 - Administrative actions are logged with their reason, and the log cannot be edited through the app.
 
-One trade-off: the content security policy allows inline scripts, because removing that requires a nonce per request.
+No site is impossible to attack. Have a specialist test it before you handle many customers or large payments.
+
+Lost phone and lost recovery codes: after checking who is asking, delete the person's factor in Supabase (Authentication, Users).
 
 ## Before you launch
 
@@ -193,7 +205,9 @@ One trade-off: the content security policy allows inline scripts, because removi
 - **Minimum ages** are 18, with higher values for some countries in `eligibility_rules`. They are a starting point, not legal advice.
 - **Age is declared, not verified.**
 - **VAT and invoices** need setting up in Stripe.
-- **Cookies** are limited to the session, the language and a short-lived security cookie, so there is no consent banner. If you add analytics or advertising, add consent first.
+- **Password settings in Supabase**: under Authentication, set the minimum length to 12 and require all character types, to match `supabase/config.jsonc`. Leaked-password protection needs a paid Supabase plan. The site has its own check either way.
+- **Login limits in Supabase** count by IP address, and logins reach Supabase from the hosting server. Before you have many users, set up IP address forwarding (Authentication, Rate Limits).
+- **Cookies** are limited to the session, the language, the known-device mark and short-lived security cookies, so there is no consent banner. If you add analytics or advertising, add consent first.
 - **Backups**: check the backup options of your Supabase plan.
 
 ## Known limits

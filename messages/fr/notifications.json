@@ -22,6 +22,12 @@
     "plan_changed": "Vous avez maintenant l’offre {plan, select, pro {Pro} business {Business} other {Gratuit}}",
     "plan_ended": "Votre offre payante a pris fin. Vous êtes sur l’offre gratuite.",
     "payment_failed": "Votre dernier paiement a échoué. Mettez à jour votre moyen de paiement.",
+    "security_password": "Votre mot de passe a été modifié. Si ce n’est pas vous, réinitialisez-le tout de suite.",
+    "security_email": "L’adresse e-mail de votre compte a été modifiée",
+    "security_two_step_on": "La validation en deux étapes a été activée",
+    "security_two_step_off": "La validation en deux étapes a été désactivée. Si ce n’est pas vous, changez votre mot de passe.",
+    "security_sign_in": "Nouvelle connexion à votre compte : {device}. Si ce n’est pas vous, changez votre mot de passe.",
     "unknown": "Votre compte a été mis à jour"
-  }
+  },
+  "someDevice": "un appareil inconnu"
 }

@@ -8,12 +8,11 @@ import { ReportDialog } from "@/components/creator/report-dialog";
 import { Button } from "@/components/ui/button";
 import { ConfirmAction } from "@/components/ui/dialog";
 import { Avatar } from "@/components/ui/misc";
-import { markRead, sendMessage, setBlocked } from "@/features/messaging/actions";
+import { markRead, olderMessages, sendMessage, setBlocked } from "@/features/messaging/actions";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
 import { MESSAGE_PAGE as PAGE } from "@/lib/constants";
 import { publicImage } from "@/lib/storage";
-import { createClient } from "@/lib/supabase/client";
 import { subscribeSignedIn } from "@/lib/supabase/live";
 import type { Database } from "@/types/database";
 
@@ -82,9 +81,10 @@ function Thread({ base, userId, timeZone, current, initial }: { base: string; us
   useLayoutEffect(() => { list.current?.scrollTo({ top: list.current.scrollHeight }); }, [last?.id]);
 
   const loadOlder = async () => {
-    const { data } = await createClient().from("messages").select("id, body, created_at, sender_id").eq("conversation_id", current.id).lt("created_at", messages[0]!.created_at).order("created_at", { ascending: false }).limit(PAGE);
-    setExtra((l) => merge(l, data ?? []));
-    setMore(data?.length === PAGE);
+    const older = await olderMessages(current.id, messages[0]!.created_at);
+    if (!older) { toast.error(e("unexpected")); return; }
+    setExtra((l) => merge(l, older));
+    setMore(older.length === PAGE);
   };
   const send = () => {
     const text = draft.trim();

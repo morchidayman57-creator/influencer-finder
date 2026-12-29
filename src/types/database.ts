@@ -682,6 +682,9 @@ isOneToOne: false
 "creator_view_stats":
 { Args: Record<PropertyKey, never>; Returns: Json
                            },
+"end_session":
+{ Args: { "p_id": string }; Returns: undefined
+                           },
 "invite_team_member":
 { Args: { "p_email": string,"p_role": Database["public"]['Enums']["team_role"] }; Returns: undefined
                            },
@@ -692,6 +695,14 @@ isOneToOne: false
                            },
 "mark_conversation_read":
 { Args: { "p_conversation": string }; Returns: undefined
+                           },
+"my_sessions":
+{ Args: Record<PropertyKey, never>; Returns: {
+              "created_at": string,"id": string,"is_current": boolean,"last_seen_at": string,"user_agent": string
+            }[]
+                           },
+"open_signup":
+{ Args: { "p_email": string }; Returns: string
                            },
 "platform_stats":
 { Args: Record<PropertyKey, never>; Returns: Json
@@ -704,6 +715,9 @@ isOneToOne: false
                            },
 "revise_collaboration":
 { Args: { "p_additional_info"?: string,"p_budget": number,"p_currency": string,"p_deadline": string,"p_deliverables": string,"p_description": string,"p_note"?: string,"p_request": string }; Returns: undefined
+                           },
+"save_recovery_codes":
+{ Args: { "p_hashes": (string)[],"p_user": string }; Returns: undefined
                            },
 "search_creators":
 { Args: { "p_category"?: string,"p_country"?: string,"p_currency"?: string,"p_language"?: string,"p_max_budget"?: number,"p_max_followers"?: number,"p_min_budget"?: number,"p_min_engagement"?: number,"p_min_followers"?: number,"p_min_views"?: number,"p_page"?: number,"p_page_size"?: number,"p_platform"?: Database["public"]['Enums']["social_platform"],"p_query"?: string,"p_sort"?: string,"p_verified_only"?: boolean }; Returns: {
@@ -721,6 +735,9 @@ isOneToOne: false
                            },
 "unread_message_count":
 { Args: Record<PropertyKey, never>; Returns: number
+                           },
+"use_recovery_code":
+{ Args: { "p_hash": string,"p_user": string }; Returns: boolean
                            }
           }
           Enums: {

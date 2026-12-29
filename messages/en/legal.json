@@ -20,7 +20,8 @@
           "Creator profile data you publish: display name, username, picture, introduction, categories, languages, prices, portfolio, social accounts and their statistics.",
           "Company data, shown only to creators the brand has contacted and to its team.",
           "Messages, proposals, reviews, reports and support requests.",
-          "Profile views, counted with a code derived from the visitor’s IP address and browser. The code changes every day and cannot be turned back into an address by us in practice."
+          "Profile views, counted with a code derived from the visitor’s IP address and browser. The code changes every day and cannot be turned back into an address by us in practice.",
+          "Security data: the browser and IP address of each login, kept with your session so that you can see and end your logins in Settings."
         ]
       },
       {
@@ -28,7 +29,8 @@
         "title": "Why we use it",
         "body": [
           "To provide the service you signed up for (contract), to prevent abuse and keep accounts secure (legitimate interest), and to meet legal duties such as accounting. [Confirm each legal basis.]",
-          "Your date of birth is used only to check that you have reached legal age."
+          "Your date of birth is used only to check that you have reached legal age.",
+          "When you choose a password, we check that it is not in the public lists of leaked passwords kept by Have I Been Pwned. We send only the first five characters of a coded form of it, never the password, your name or your email."
         ]
       },
       {
@@ -65,7 +67,7 @@
         "id": "cookies",
         "title": "Cookies",
         "body": [
-          "We set only cookies the site needs: your login session, your language, and a ten-minute security cookie while you connect a social account. We use no advertising or analytics cookies, which is why there is no consent banner. If that changes, consent will be asked first."
+          "We set only cookies the site needs: your login session, your language, a one-year cookie that recognises this browser so that we can tell you about logins from a new one, a one-day cookie while you confirm your email, and a ten-minute security cookie while you connect a social account. We use no advertising or analytics cookies, which is why there is no consent banner. If that changes, consent will be asked first."
         ]
       }
     ]
