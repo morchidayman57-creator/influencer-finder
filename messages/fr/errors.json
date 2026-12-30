@@ -6,6 +6,7 @@
   "too_long": "Ce texte est trop long.",
   "too_short": "Ajoutez un peu plus de détails.",
   "email_invalid": "Saisissez une adresse complète, comme nom@exemple.com.",
+  "email_refused": "Cette adresse ne peut pas recevoir d’e-mail. Vérifiez-la ou utilisez-en une autre.",
   "password_short": "Utilisez au moins 12 caractères.",
   "password_weak": "Utilisez des majuscules, des minuscules, un chiffre et un symbole.",
   "password_common": "Trop facile à deviner. Évitez les noms, les mots courants et les suites comme 1234.",

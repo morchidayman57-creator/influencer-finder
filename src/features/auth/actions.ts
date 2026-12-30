@@ -58,6 +58,7 @@ export async function register(_: ActionState, form: FormData): Promise<ActionSt
     },
   });
   // An address that already has an account gets the same answer, so nobody can probe for members.
+  if (error?.code === "email_address_invalid") return failure("check_fields", { email: "email_refused" });
   if (error && error.code !== "user_already_exists") return authFailure(error);
   if (created.user) (await cookies()).set(SIGNUP_COOKIE, created.user.id, { ...SESSION_COOKIE, maxAge: 60 * 60 * 24 });
   return checkInbox();
