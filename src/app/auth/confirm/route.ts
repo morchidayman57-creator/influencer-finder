@@ -9,6 +9,8 @@ import { createClient } from "@/lib/supabase/server";
 
 const TYPES: string[] = ["email", "signup", "recovery", "email_change"] satisfies EmailOtpType[];
 
+const CODE = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
+
 /** `next` is a path, or this site's own address when it comes from an email template. */
 function destination(value: string | null): string {
   if (!value) return "/dashboard";
@@ -36,8 +38,9 @@ export async function GET(request: NextRequest) {
     const { data, error } = await supabase.auth.verifyOtp({ token_hash: token, type: type as EmailOtpType });
     if (error) return to("/login?error=link");
     session = data.session;
-  } else if (code) {
+  } else if (code && CODE.test(code)) {
     const { data, error } = await supabase.auth.exchangeCodeForSession(code);
+    if (error?.code === "flow_state_not_found" || error?.code === "flow_state_expired") return to("/login?error=link");
     // Supabase has already accepted the link, but it opens a session only in the browser that asked for it.
     if (error) return to(next === "/reset-password" ? "/login?error=browser" : "/login?confirmed=1");
     session = data.session;

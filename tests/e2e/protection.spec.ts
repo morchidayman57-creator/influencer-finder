@@ -39,7 +39,7 @@ test("a confirmation link opened elsewhere asks for the password", async ({ page
   await expect(page.getByRole("heading", { name: "Check your inbox" })).toBeVisible();
   const other = await (await browser.newContext()).newPage();
   await other.goto((await emailedLink(email)).link);
-  await expect(other.getByText("Your email is confirmed.")).toBeVisible();
+  await expect(other.getByText("your address is confirmed.")).toBeVisible();
   await other.goto("/dashboard");
   await expect(other).toHaveURL(/\/login/);
   await login(other, email);

@@ -66,7 +66,7 @@ export async function creator(o: CreatorOptions = {}): Promise<User & { username
   ok(await u.db.from("creator_profiles").update({ username, display_name: o.name ?? `Creator ${username}`, bio: o.bio ?? "A test creator with a long enough bio.", country: o.country ?? "FR", languages: o.languages ?? ["fr"], price_min: o.price ?? 100, currency: o.currency ?? "EUR" }).eq("user_id", u.id));
   const { data: categories } = await admin.from("categories").select("id, slug").in("slug", o.categories ?? ["travel"]);
   ok(await u.db.from("creator_categories").insert(categories!.map((c) => ({ creator_id: u.id, category_id: c.id }))));
-  ok(await u.db.from("social_accounts").insert({ creator_id: u.id, platform: o.platform ?? "tiktok", handle: username, url: `https://example.com/${username}`, followers: o.followers ?? 5000, avg_views: o.views ?? 1000, engagement_rate: o.engagement ?? 5 }));
+  ok(await u.db.from("social_accounts").insert({ creator_id: u.id, platform: o.platform ?? "tiktok", handle: username, url: `https://www.${o.platform ?? "tiktok"}.com/@${username}`, followers: o.followers ?? 5000, avg_views: o.views ?? 1000, engagement_rate: o.engagement ?? 5 }));
   ok(await u.db.from("creator_profiles").update({ is_published: true }).eq("user_id", u.id));
   return { ...u, username };
 }

@@ -8,9 +8,11 @@ import type { Locale } from "@/i18n/routing";
 import { failure, type ActionState } from "@/lib/action";
 import { requireAccount, type Account } from "@/lib/auth";
 import { SITE_URL } from "@/lib/env";
+import { rateLimit } from "@/lib/security/rate-limit";
 import { getStripe, isBillingConfigured, priceFor } from "@/lib/stripe/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 
+const tooMany = async (a: Account) => !(await rateLimit("billing", 20, 3600, a.id));
 const LIVE = ["active", "trialing", "past_due"];
 const hasLiveSubscription = (a: Account) => a.subscription?.source === "stripe" && LIVE.includes(a.subscription.status);
 
@@ -28,6 +30,7 @@ export async function startCheckout(_: ActionState, form: FormData): Promise<Act
   const admin = createAdminClient();
   const price = priceFor(plan.data);
   if (!stripe || !admin || !price || !isBillingConfigured()) return failure("billing_not_configured");
+  if (await tooMany(account)) return failure("rate_limited");
   if (hasLiveSubscription(account)) return openBillingPortal();
 
   let url: string | null = null;
@@ -64,6 +67,7 @@ export async function openBillingPortal(): Promise<ActionState> {
   const stripe = getStripe();
   const customer = account.subscription?.stripe_customer_id;
   if (!stripe || !customer) return failure("billing_not_configured");
+  if (await tooMany(account)) return failure("rate_limited");
   let url: string | null = null;
   try {
     url = (await stripe.billingPortal.sessions.create({ customer, return_url: await returnUrl(account) })).url;
@@ -80,6 +84,7 @@ export async function setCancellation(_: ActionState, form: FormData): Promise<A
   const stripe = getStripe();
   const id = account.subscription?.stripe_subscription_id;
   if (!stripe || !id || !hasLiveSubscription(account)) return failure("billing_not_configured");
+  if (await tooMany(account)) return failure("rate_limited");
   try {
     await stripe.subscriptions.update(id, { cancel_at_period_end: form.get("cancel") === "true" });
   } catch (cause) {

@@ -55,7 +55,7 @@ delete from auth.users where email like '%@demo.invalid';
 | `npm run typecheck` | TypeScript | |
 | `npm run lint` | ESLint | |
 | `npm test` | Validation, plan rules, encryption, statistics parsing, translations in sync | |
-| `npm run test:integration` | Registration, roles, row-level security, search, favorites, messaging, collaborations, campaigns, moderation, Stripe webhook | Local Supabase with demo data |
+| `npm run test:integration` | Registration, roles, row-level security, search, favorites, messaging, collaborations, campaigns, moderation, Stripe webhook, attacks made with the public key | Local Supabase with demo data |
 | `npm run build && npm run test:e2e` | Whole journeys in a browser, on desktop and phone sizes | Local Supabase with demo data |
 | `npm run check` | Type check, lint, unit tests and build in one go | |
 
@@ -182,7 +182,7 @@ Do not run `supabase config push`: it would copy the localhost addresses to prod
 - Two-step verification with an authenticator app and eight single-use recovery codes. Until the code is given, the database API, stored files and live updates answer nothing. Administrators must turn it on.
 - People see the devices that are logged in and can log them out, which takes effect at once. They are notified of new devices and of password, email and two-step changes.
 - Changing a password needs the current one or a link emailed within the last hour, and logs out other devices.
-- Limits on login, codes, registration, recovery, messages, reports and contact.
+- Limits on login, codes, registration, recovery, messages, reports, contact and payment pages.
 
 **Site**
 - Session cookies cannot be read by scripts. The browser holds a short-lived token only for live updates, in memory.
@@ -190,6 +190,8 @@ Do not run `supabase config push`: it would copy the localhost addresses to prod
 - Images can be added only by the server, which identifies them by their bytes and re-encodes them (this strips location data).
 - Row-level security on every table, and column-level grants. Users cannot change their status, type, plan, birth date or verification labels.
 - The birth date is removed from session tokens by a database trigger.
+- Prices come only from the server's Stripe settings. The browser sends the name of a plan, and anything else it adds is ignored.
+- The database limits the length and content of every field again, in case someone skips the forms. A TikTok, Instagram or YouTube link must lead to that network.
 - Stripe events are verified by signature, applied once, and ignored when older than what is stored.
 - Social tokens are encrypted with AES-256-GCM and readable only by the server.
 - An answer to a proposal applies only to the version the person was looking at.
